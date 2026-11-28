@@ -1,10 +1,13 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 27 de noviembre de 2026
+## Estado del proyecto · 28 de noviembre de 2026
 
-El último hito de `desarrollo` es la etapa **21C.4**, del 27 de noviembre de 2026. La portada comercial integra la insignia oficial de Astra Pulse en el panel inferior del gabinete ilustrado. El navegador elige entre las variantes WebP de 384 y 627 px en `assets/hardware/`. El catálogo conserva la ilustración original.
+**Último hito · 21C.5.** El selector de KOLOSSUS y Astra Pulse desplaza las dos páginas simultáneamente en direcciones complementarias durante 700 ms. El encabezado conserva su posición. Los enlaces admiten movimiento reducido y navegación sin JavaScript.
+
+La etapa **21C.4** quedó respaldada en [d5a070d](https://github.com/starpulseok/starpulse-web/commit/d5a070d46ac60608b648037ad53f3ab56f14ad0e). La portada comercial integra la insignia oficial de Astra Pulse en el panel inferior del gabinete ilustrado. El navegador elige entre las variantes WebP de 384 y 627 px en `assets/hardware/`. El catálogo conserva la ilustración original.
 
 El cierre de las etapas 21C.2 y 21C.3 quedó respaldado en [ad41a2e](https://github.com/starpulseok/starpulse-web/commit/ad41a2e0d8ecf4c16d44118127a01e3ff9427102). Star Pulse adoptó la denominación comercial **Astra Pulse**. El catálogo y el explorador Empresa/Persona incluyen Mini PC y consultas por equipamiento por separado.
+
 
 **Lanzamiento oficial v1.0.0 pendiente.** Las tres páginas se ofrecen como vista preliminar con `noindex`.
 

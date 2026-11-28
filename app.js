@@ -26,3 +26,34 @@ window.addEventListener("scroll", updateNavigation, { passive: true });
 window.addEventListener("resize", updateNavigation);
 window.addEventListener("pageshow", updateNavigation);
 updateNavigation();
+
+// Registrar la activación del enlace sin interceptar la navegación del navegador.
+let brandDestination;
+window.addEventListener("click", event => {
+  const link = event.target.closest?.(".brands a:not([aria-current])");
+  const sameTab = !event.defaultPrevented && event.button === 0 &&
+    !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+  brandDestination = sameTab && link ? link.href : null;
+});
+window.addEventListener("pageswap", event => {
+  const destination = event.activation?.entry?.url;
+  if (!brandDestination || (destination && destination !== brandDestination)) {
+    event.viewTransition?.skipTransition();
+  }
+  brandDestination = null;
+});
+
+/* Preparar la primera imagen antes de poner en marcha el reloj del deslizamiento. */
+window.addEventListener("pagereveal", event => {
+  const transition = event.viewTransition;
+  if (!transition) return;
+  transition.ready.then(async () => {
+    const slide = document.getAnimations().find(animation => animation.animationName === "brand-slide");
+    if (!slide) return;
+    slide.pause();
+    slide.currentTime = 0;
+    const hero = document.querySelector(".hero img");
+    if (hero) await Promise.race([hero.decode().catch(() => {}), new Promise(done => setTimeout(done, 180))]);
+    requestAnimationFrame(() => requestAnimationFrame(() => slide.play()));
+  }, () => {});
+});

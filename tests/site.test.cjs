@@ -87,6 +87,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
         await page.goto(base);
         await page.locator(".portal.star").click();
         for (const brand of ["Astra Pulse", "Kolossus"]) {
+          await page.waitForLoadState("load");
           assert((await page.title()).toLowerCase().startsWith(brand.toLowerCase()));
           const navLinks = page.locator(".header nav a");
           assert(await navLinks.evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 44)));

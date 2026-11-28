@@ -13,7 +13,7 @@ function loadLibrary(name) {
   });
 }
 
-async function enableMotion() {
+async function enableMotion(animateHero = true) {
   if (!motionPreference.matches || motionLibraries) return;
   motionLibraries = loadLibrary("gsap").then(() => loadLibrary("ScrollTrigger"));
   try { await motionLibraries; } catch { return; }
@@ -26,11 +26,11 @@ async function enableMotion() {
     if (!allowed) return;
     const distance = desktop ? 14 : 5;
     const hero = document.querySelector(".hero");
-    gsap.from(hero.querySelectorAll("h1,p,.actions,.button,.art,.architecture"), {
+    if (animateHero) gsap.from(hero.querySelectorAll("h1,p,.actions,.button,.art,.architecture"), {
       opacity: .78, y: distance, duration: .48, stagger: .035, clearProps: "transform,opacity"
     });
     const workstation = hero.querySelector(".art img");
-    if (workstation) {
+    if (workstation && animateHero) {
       gsap.from(workstation, { scale: desktop ? 1.045 : 1.015, duration: .95, ease: "power2.out" });
     }
     document.querySelectorAll("main h2,.cards article,.services li").forEach(el => {
@@ -52,5 +52,13 @@ async function enableMotion() {
     return () => cards.forEach(card => card.removeEventListener("pointermove", light));
   });
 }
-motionPreference.addEventListener("change", enableMotion);
-enableMotion();
+motionPreference.addEventListener("change", () => enableMotion());
+/* El deslizamiento ya presenta la portada. Iniciar los efectos de scroll al terminar. */
+let incomingTransition = document.activeViewTransition;
+window.addEventListener("pagereveal", event => {
+  incomingTransition = event.viewTransition;
+}, { once: true });
+requestAnimationFrame(() => {
+  if (incomingTransition) incomingTransition.finished.then(() => enableMotion(false));
+  else enableMotion();
+});

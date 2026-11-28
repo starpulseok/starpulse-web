@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Etapa 21C.5 · Transiciones entre marcas · 28 de noviembre de 2026
+
+- El selector utiliza la transición nativa entre documentos, con entrada y salida simultáneas de 700 ms, encabezado estable y sentido inverso al regresar. La navegación por enlaces e historial mantiene sus destinos.
+
 ## Etapa 21C.4 · Insignia en la portada de Astra Pulse · 27 de noviembre de 2026
 
 - La ilustración principal integra el isotipo y el nombre de Astra Pulse en el panel inferior del gabinete. Se conservan la imagen original y su uso en el catálogo.

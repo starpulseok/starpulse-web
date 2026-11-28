@@ -33,7 +33,6 @@
 }
 @media (prefers-reduced-motion:no-preference) {
   html { scroll-behavior: smooth; }
-  ::view-transition-group(root) { animation-duration: .22s; }
   .brands a,.button,.cards svg,.cards article,.services li { transition: transform .2s ease, background-color .2s, box-shadow .2s; }
   .button:active,.brands a:active { transform: scale(.98); }
   @media (hover:hover) and (pointer:fine) {
@@ -58,7 +57,6 @@
 .joint-link { color:inherit; font:600 .88rem/1.2 system-ui,sans-serif; text-underline-offset:.2em; padding-block:.5rem; }
 @media(max-width:25rem) { .brand-home { gap:.3rem; } }
 
-@media (prefers-reduced-motion:reduce) { ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) { animation:none; } }
 
 .header .brand-home .brands a { min-height:44px; }
 .header .joint-link,.header nav a { display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box; }
@@ -83,3 +81,32 @@ footer a { display:inline-flex; align-items:center; min-height:2.75rem; }
 }
 
 .inicio-icono { flex:none; margin-inline-end:.35em; }
+
+/* El selector conserva la navegación entre documentos y desplaza solo el contenido. */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .header { view-transition-name: brand-header; }
+
+  :root { --incoming-offset: 100%; --outgoing-offset: -100%; }
+  :root:has(body#inicio) { --incoming-offset: -100%; --outgoing-offset: 100%; }
+
+  ::view-transition-group(root), ::view-transition-group(brand-header) { animation: none; }
+  /* Las capturas ocupan dos paneles contiguos en una sola pista. */
+  ::view-transition-image-pair(root) {
+    overflow: visible;
+    will-change: transform;
+    animation: brand-slide 700ms cubic-bezier(.35, 0, .65, 1) both;
+  }
+  ::view-transition-old(root), ::view-transition-new(root) {
+    animation: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+  }
+  ::view-transition-new(root) { transform: translateX(var(--incoming-offset)); }
+  ::view-transition-group(brand-header) { z-index: 1; }
+  ::view-transition-old(brand-header) { display: none; }
+  ::view-transition-new(brand-header) { animation: none; mix-blend-mode: normal; }
+}
+@keyframes brand-slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(var(--outgoing-offset)); }
+}
