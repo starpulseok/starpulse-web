@@ -65,7 +65,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
       }
     } finally { await audit.close(); }
   }
-  for (const width of [320, 360, 390, 430, 768, 1024, 1440, 1920]) {
+  for (const width of [320, 360, 390, 430, 768, 1024, 1280, 1440, 1920]) {
     for (const javaScriptEnabled of [false, true]) {
       await t.test(width + " px, JavaScript " + javaScriptEnabled, async t => {
         const page = await browser.newPage({ viewport: { width, height: 800 }, javaScriptEnabled, reducedMotion: "reduce" });
@@ -86,6 +86,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
         assert.equal(page.url(),base + "astrapulse/index.html#productos");
         await page.goto(base);
         await page.locator(".portal.star").click();
+        let headerHeight;
         for (const brand of ["Astra Pulse", "Kolossus"]) {
           await page.waitForLoadState("load");
           assert((await page.title()).toLowerCase().startsWith(brand.toLowerCase()));
@@ -94,18 +95,24 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           assert(await navLinks.evaluateAll(links => links.every((a,i) => i === 0 ||
             (document.getElementById(links[i-1].hash.slice(1)).compareDocumentPosition(document.getElementById(a.hash.slice(1))) & Node.DOCUMENT_POSITION_FOLLOWING))));
           assert(await page.evaluate(() => [...document.images].every(i => i.hasAttribute("alt") && i.hasAttribute("width") && i.hasAttribute("height"))));
-          const selector = page.getByRole("group", { name: "Seleccionar marca" });
-          const links = selector.getByRole("link");
-          assert.equal(await links.count(), 2);
-          assert.equal((await selector.locator(".brand-location strong").innerText()).toLowerCase(), brand.toLowerCase());
-          assert(await links.evaluateAll(items => items.every(a => a.hasAttribute("aria-label") &&
+          const height = (await page.locator(".header").boundingBox()).height;
+          if (headerHeight !== undefined) assert(Math.abs(height - headerHeight) <= 1, "Altura estable entre empresas");
+          headerHeight = height;
+          const brandRow = page.locator(".brand-home");
+          const partner = brand === "Astra Pulse" ? "KOLOSSUS" : "Astra Pulse";
+          const changeBrand = brandRow.getByRole("link", { name: "Ir a " + partner });
+          assert.equal(await brandRow.getByRole("link").count(), 2);
+          assert(await changeBrand.isVisible());
+          assert(await brandRow.getByRole("link", { name: "Inicio", exact:true }).isVisible());
+          const activeLogo = brandRow.locator(".current-brand");
+          assert.equal((await activeLogo.getAttribute("alt")).toLowerCase(), brand.toLowerCase());
+          assert(await activeLogo.evaluate(img => {
+            const rect = img.getBoundingClientRect();
+            return Math.abs(rect.left + rect.width / 2 - document.documentElement.clientWidth / 2) <= 1;
+          }));
+          assert(await brandRow.getByRole("link").evaluateAll(items => items.every(a =>
             a.getBoundingClientRect().width >= 48 && a.getBoundingClientRect().height >= 48)));
           assert.equal(await page.locator("footer .web-credit").innerText(), "Diseño y desarrollo web: Martín J. Oberto");
-
-          assert.equal(await selector.locator('[aria-current="page"]').count(), 1);
-          assert.equal(await links.nth(brand === "Astra Pulse" ? 1 : 0).getAttribute("aria-current"), "page");
-          assert(await links.last().getByAltText("Astra Pulse").isVisible());
-          assert(await links.first().getByAltText("Kolossus").isVisible());
           assert.equal(await page.locator('script[src*="/gsap/"]').count(), 0);
           await page.keyboard.press("Tab");
           assert.match(await page.locator(":focus").innerText(), /Saltar al contenido/);
@@ -329,7 +336,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             assert.equal(ico.readUInt16LE(4), 3);
             assert.deepEqual([6, 22, 38].map(offset => [ico[offset], ico[offset + 1]]),
               [[16, 16], [32, 32], [48, 48]]);
-            await page.locator('a[href="../kolossus/index.html"]').click();
+            await changeBrand.press("Enter");
             assert.equal(page.url(), base + "kolossus/index.html");
           } else {
             assert.equal(await page.locator('a[href*="linktr.ee"]').getAttribute("href"), "https://linktr.ee/kolossusti");

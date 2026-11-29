@@ -30,7 +30,7 @@ updateNavigation();
 // Registrar la activación del enlace sin interceptar la navegación del navegador.
 let brandDestination;
 window.addEventListener("click", event => {
-  const link = event.target.closest?.(".brands a:not([aria-current])");
+  const link = event.target.closest?.(".switch-brand");
   const sameTab = !event.defaultPrevented && event.button === 0 &&
     !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
   brandDestination = sameTab && link ? link.href : null;

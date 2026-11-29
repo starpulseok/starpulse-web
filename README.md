@@ -2,7 +2,9 @@
 
 ## Estado del proyecto · 29 de noviembre de 2026
 
-**Último hito aprobado · Etapa 21C.6.** Se renovaron el selector, la portada y las ilustraciones de KOLOSSUS. Astra Pulse presenta el perfil de Martín J. Oberto. Ambos pies incluyen el crédito de desarrollo.
+**Último hito aprobado · Etapa 21C.7.** El encabezado presenta Inicio a la izquierda, el logo de la empresa activa en el centro y un único acceso a la otra empresa a la derecha.
+
+**Respaldo anterior · [Etapa 21C.6](https://github.com/starpulseok/starpulse-web/commit/5bd2a86aab24f3511a9551c7334a1ba8e04de57e).** Se renovaron el selector, la portada y las ilustraciones de KOLOSSUS. Astra Pulse presenta el perfil de Martín J. Oberto. Ambos pies incluyen el crédito de desarrollo.
 
 **Respaldo anterior · [21C.5](https://github.com/starpulseok/starpulse-web/commit/5ae906a084758a53f46485eb38ac3ff012aee175).** El selector de KOLOSSUS y Astra Pulse desplaza las dos páginas simultáneamente en direcciones complementarias durante 700 ms. El encabezado conserva su posición. Los enlaces admiten movimiento reducido y navegación sin JavaScript.
 
@@ -145,6 +147,6 @@ Las plantillas HTML `plantilla-organizaciones` y `plantilla-proyectos` son inert
 
 ## Recursos institucionales de KOLOSSUS
 
-Las ilustraciones de `kolossus/ilustraciones/` se generaron con ImageGen para el sitio. La portada y las cinco áreas de servicio usan modelos técnicos isométricos sobre fondo blanco. La franja de sectores muestra arquitectura esquemática conectada. Son composiciones conceptuales. Los pictogramas de sectores siguen en el HTML. En pantallas estrechas el selector usa isotipos, mientras el nombre de la marca activa permanece en el centro. Las imágenes se distribuyen en WebP con dimensiones explícitas; los recursos posteriores a la portada usan carga diferida.
+Las ilustraciones de `kolossus/ilustraciones/` se generaron con ImageGen para el sitio. La portada y las cinco áreas de servicio usan modelos técnicos isométricos sobre fondo blanco. La franja de sectores muestra arquitectura esquemática conectada. Son composiciones conceptuales. Los pictogramas de sectores siguen en el HTML. Las imágenes se distribuyen en WebP con dimensiones explícitas; los recursos posteriores a la portada usan carga diferida.
 
 La marca transparente deriva de `assets/2024_LOGO_v1.01.png`: se extrajo el fondo blanco y se conservó la silueta azul. El crédito de desarrollo se mantiene como texto hasta que haya una URL de portafolio aprobada.

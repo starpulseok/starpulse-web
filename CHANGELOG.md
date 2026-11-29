@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Etapa 21C.7 · Simplificación del encabezado · 29 de noviembre de 2026
+
+- Encabezado con logo central y enlace directo a la otra empresa en ambas páginas.
+
 ## Etapa 21C.6 · Identidad visual y accesibilidad · 29 de noviembre de 2026
 
 - Selector con marca activa central, logos laterales y controles táctiles de 48 px.
