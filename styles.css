@@ -108,3 +108,10 @@ summary:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
   .split,.cards { grid-template-columns:1fr; }
   .hero .art { max-width:21rem; margin-inline:auto; }
 }
+
+.profile-lead { display:grid; grid-template-columns:minmax(12rem,.65fr) minmax(0,1.35fr); align-items:center; gap:clamp(1rem,4vw,3rem); padding:clamp(1.25rem,3vw,2.2rem); margin-block:2rem; border-left:4px solid var(--gold); background:#f3f6fa; color:#142640; }
+.profile-lead img { display:block; width:7.5rem; height:auto; margin-bottom:1rem; mix-blend-mode:multiply; }
+.profile-lead h3 { font-size:1.6rem; margin:0; }
+.profile-lead p { margin:.5rem 0 0; }
+.profile-lead [lang] { color:#45556d; }
+@media(max-width:40rem) { .profile-lead { grid-template-columns:1fr; } }

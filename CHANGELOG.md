@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## Etapa 21C.6 · Identidad visual y accesibilidad · 29 de noviembre de 2026
+
+- Selector con marca activa central, logos laterales y controles táctiles de 48 px.
+- Portada de KOLOSSUS con logo transparente, ilustraciones técnicas y franja de sectores. Perfil de Martín J. Oberto en Astra Pulse y crédito compartido de desarrollo.
+
 ## Etapa 21C.5 · Transiciones entre marcas · 28 de noviembre de 2026
 
 - El selector utiliza la transición nativa entre documentos, con entrada y salida simultáneas de 700 ms, encabezado estable y sentido inverso al regresar. La navegación por enlaces e historial mantiene sus destinos.

@@ -13,7 +13,7 @@ Usá Git, Node.js 22 y Python 3.9 o posterior. El sitio es estático. Cloná el 
 | Categorías y actividades de Astra Pulse | Editá `astrapulse/index.html` y las interacciones en `explore.js`. Comprobá el catálogo, ambos perfiles, los anclajes, la comparación y el resumen del mensaje. |
 | Textos y contacto | Actualizá el HTML visible y, si corresponde, títulos, metadatos y JSON-LD. Buscá el correo o número anterior en todo el proyecto. Actualizá enlaces directos, borradores y pruebas. Revisá `contacto.js`, `guide.js` y `explore.js`. Usá solo canales aprobados. |
 | Imágenes | Conservá los originales y su procedencia. Ajustá dimensiones, texto alternativo, `srcset` y `sizes` según su uso. Registrá cada nuevo recurso público en `tools/publicacion.txt`. |
-| Presentación compartida | `experience.css`, `motion.js`, `vendor/gsap/`. Conservá versiones compatibles, avisos de licencia y soporte de movimiento reducido. |
+| Presentación compartida | `experience.css`, `motion.js`, `vendor/gsap/`. Al modificar el selector, verificá el nombre central de la marca activa, los isotipos móviles, los controles de 48 px y el desplazamiento de 700 ms en ambos sentidos. Conservá versiones compatibles, avisos de licencia y soporte de movimiento reducido. |
 
 Serví desde la raíz con `python -m http.server 8000 --bind 127.0.0.1`. Para una revisión funcional, seguí la instalación de Playwright y la matriz de navegadores del [README](README.md#pruebas). Revisá teclado, foco, zoom, anchos móviles y alternativas sin JavaScript. Los mensajes comerciales se prueban hasta la preparación del borrador.
 

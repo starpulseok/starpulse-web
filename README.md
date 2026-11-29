@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 28 de noviembre de 2026
+## Estado del proyecto · 29 de noviembre de 2026
 
-**Último hito · 21C.5.** El selector de KOLOSSUS y Astra Pulse desplaza las dos páginas simultáneamente en direcciones complementarias durante 700 ms. El encabezado conserva su posición. Los enlaces admiten movimiento reducido y navegación sin JavaScript.
+**Último hito aprobado · Etapa 21C.6.** Se renovaron el selector, la portada y las ilustraciones de KOLOSSUS. Astra Pulse presenta el perfil de Martín J. Oberto. Ambos pies incluyen el crédito de desarrollo.
+
+**Respaldo anterior · [21C.5](https://github.com/starpulseok/starpulse-web/commit/5ae906a084758a53f46485eb38ac3ff012aee175).** El selector de KOLOSSUS y Astra Pulse desplaza las dos páginas simultáneamente en direcciones complementarias durante 700 ms. El encabezado conserva su posición. Los enlaces admiten movimiento reducido y navegación sin JavaScript.
 
 La etapa **21C.4** quedó respaldada en [d5a070d](https://github.com/starpulseok/starpulse-web/commit/d5a070d46ac60608b648037ad53f3ab56f14ad0e). La portada comercial integra la insignia oficial de Astra Pulse en el panel inferior del gabinete ilustrado. El navegador elige entre las variantes WebP de 384 y 627 px en `assets/hardware/`. El catálogo conserva la ilustración original.
 
@@ -125,7 +127,7 @@ El tipo de consulta «Reunión» prepara un pedido de coordinación por los mism
 
 ## Revisión visual y responsive
 
-La suite recorre las tres páginas a 320, 360, 390, 430, 768, 1024, 1440 y 1920 px con JavaScript activado y desactivado. Comprueba el orden de los enlaces según las secciones reales, los destinos entre marcas, los borradores de contacto y la navegación por teclado. Los enlaces de navegación ofrecen 44 px de altura y el encabezado deja de fijarse cuando queda poca altura visible. Para revisar los estilos, verificá también el zoom al 200 %, el foco y la preferencia de movimiento reducido.
+La suite recorre las tres páginas a 320, 360, 390, 430, 768, 1024, 1440 y 1920 px con JavaScript activado y desactivado. Comprueba el orden de los enlaces según las secciones reales, los destinos entre marcas, los borradores de contacto y la navegación por teclado. Los enlaces de navegación y los botones del selector ofrecen al menos 48 × 48 px y el encabezado deja de fijarse cuando queda poca altura visible. Para revisar los estilos, verificá también el zoom al 200 %, el foco y la preferencia de movimiento reducido.
 
 ## SEO y paso de preview a producción
 
@@ -140,3 +142,9 @@ Las variantes de assets/astrapulse/ derivan de assets/astrapulse-logo.png. La fi
 La entrada conserva las dos tarjetas de marca. En Astra Pulse, los accesos al explorador y al catálogo comparten un grupo y el armado por WhatsApp tiene un enlace directo. En KOLOSSUS, el ciclo explica la vida de la infraestructura y las dos modalidades de trabajo preceden a la metodología completa, disponible por teclado y sin JavaScript.
 
 Las plantillas HTML `plantilla-organizaciones` y `plantilla-proyectos` son inertes. La primera reserva una lista común para organizaciones históricas y actuales; la segunda corresponde a proyectos destacados. Incorporar únicamente material autorizado por Martín y Darío y mantener fuera del repositorio los permisos privados. Una plantilla vacía debe permanecer sin renderizar.
+
+## Recursos institucionales de KOLOSSUS
+
+Las ilustraciones de `kolossus/ilustraciones/` se generaron con ImageGen para el sitio. La portada y las cinco áreas de servicio usan modelos técnicos isométricos sobre fondo blanco. La franja de sectores muestra arquitectura esquemática conectada. Son composiciones conceptuales. Los pictogramas de sectores siguen en el HTML. En pantallas estrechas el selector usa isotipos, mientras el nombre de la marca activa permanece en el centro. Las imágenes se distribuyen en WebP con dimensiones explícitas; los recursos posteriores a la portada usan carga diferida.
+
+La marca transparente deriva de `assets/2024_LOGO_v1.01.png`: se extrajo el fondo blanco y se conservó la silueta azul. El crédito de desarrollo se mantiene como texto hasta que haya una URL de portafolio aprobada.

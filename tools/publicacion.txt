@@ -45,6 +45,17 @@ index.html
 kolossus/ciclo.css
 kolossus/ciclo.js
 kolossus/favicon.png
+kolossus/ilustraciones/consultoria.webp
+kolossus/ilustraciones/continuidad.webp
+kolossus/ilustraciones/equipamiento.webp
+kolossus/ilustraciones/evolucion.webp
+kolossus/ilustraciones/infraestructura-384.webp
+kolossus/ilustraciones/infraestructura-620.webp
+kolossus/ilustraciones/marca-transparente.webp
+kolossus/ilustraciones/monograma.webp
+kolossus/ilustraciones/redes.webp
+kolossus/ilustraciones/sectores-1120.webp
+kolossus/ilustraciones/sectores-520.webp
 kolossus/index.html
 kolossus/logo-240.webp
 kolossus/logo.webp

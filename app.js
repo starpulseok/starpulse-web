@@ -52,7 +52,7 @@ window.addEventListener("pagereveal", event => {
     if (!slide) return;
     slide.pause();
     slide.currentTime = 0;
-    const hero = document.querySelector(".hero img");
+    const hero = document.querySelector('.hero img[fetchpriority="high"]');
     if (hero) await Promise.race([hero.decode().catch(() => {}), new Promise(done => setTimeout(done, 180))]);
     requestAnimationFrame(() => requestAnimationFrame(() => slide.play()));
   }, () => {});

@@ -90,13 +90,18 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           await page.waitForLoadState("load");
           assert((await page.title()).toLowerCase().startsWith(brand.toLowerCase()));
           const navLinks = page.locator(".header nav a");
-          assert(await navLinks.evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 44)));
+          assert(await navLinks.evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 48 && a.getBoundingClientRect().width >= 48)));
           assert(await navLinks.evaluateAll(links => links.every((a,i) => i === 0 ||
             (document.getElementById(links[i-1].hash.slice(1)).compareDocumentPosition(document.getElementById(a.hash.slice(1))) & Node.DOCUMENT_POSITION_FOLLOWING))));
           assert(await page.evaluate(() => [...document.images].every(i => i.hasAttribute("alt") && i.hasAttribute("width") && i.hasAttribute("height"))));
           const selector = page.getByRole("group", { name: "Seleccionar marca" });
           const links = selector.getByRole("link");
           assert.equal(await links.count(), 2);
+          assert.equal((await selector.locator(".brand-location strong").innerText()).toLowerCase(), brand.toLowerCase());
+          assert(await links.evaluateAll(items => items.every(a => a.hasAttribute("aria-label") &&
+            a.getBoundingClientRect().width >= 48 && a.getBoundingClientRect().height >= 48)));
+          assert.equal(await page.locator("footer .web-credit").innerText(), "Diseño y desarrollo web: Martín J. Oberto");
+
           assert.equal(await selector.locator('[aria-current="page"]').count(), 1);
           assert.equal(await links.nth(brand === "Astra Pulse" ? 1 : 0).getAttribute("aria-current"), "page");
           assert(await links.last().getByAltText("Astra Pulse").isVisible());

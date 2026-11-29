@@ -49,8 +49,9 @@
 <header class="header">
   <div class="wrap bar">
     <div class="brand-home"><a class="joint-link" href="../index.html"><svg class="inicio-icono" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg>Inicio</a><div class="brands" role="group" aria-label="Seleccionar marca">
-      <a href="../kolossus/index.html"><img class="kolossus-mark" src="../assets/kolossus-selector.webp" width="310" height="61" alt="Kolossus"></a>
-      <a href="index.html" aria-current="page"><img src="../assets/astrapulse/compacto.webp" width="320" height="61" alt="Astra Pulse"></a>
+      <a href="../kolossus/index.html" aria-label="KOLOSSUS"><picture><source media="(max-width:40rem)" srcset="../kolossus/ilustraciones/monograma.webp 58w" sizes="34px" width="58" height="72"><img class="kolossus-mark" src="../assets/kolossus-selector.webp" width="310" height="61" alt="Kolossus"></picture></a>
+      <span class="brand-location"><small>Estás en</small><strong>Astra Pulse</strong></span>
+      <a href="index.html" aria-label="Astra Pulse" aria-current="page"><picture><source media="(max-width:40rem)" srcset="../assets/astrapulse/isotipo.webp 240w" sizes="34px" width="240" height="164"><img src="../assets/astrapulse/compacto.webp" width="320" height="61" alt="Astra Pulse"></picture></a>
     </div></div>
     <nav aria-label="Principal"><a class="nav-link" href="#productos">Productos</a><a class="nav-link" href="#servicios">Servicios</a><a class="nav-link" href="#quienes">Quiénes somos</a><a class="nav-link" href="#contacto">Contacto</a></nav>
   </div>
@@ -178,6 +179,13 @@
       <li><h3>Una necesidad compartida</h3><p>Las empresas, los profesionales y los particulares vinculados a ellas buscaban equipos de calidad y alguien que los ayudara a elegir según su trabajo, sus actividades y su presupuesto.</p></li>
       <li><h3>Una identidad propia</h3><p>De esa experiencia surge ASTRA PULSE. Combinamos conocimiento técnico y asesoramiento personalizado para acercar a empresas, profesionales y particulares el equipamiento adecuado para cada necesidad.</p></li>
     </ol>
+    <article class="profile-lead" aria-labelledby="perfil-martin">
+      <div><img src="../assets/astrapulse/compacto.webp" width="320" height="61" alt="Astra Pulse" loading="lazy">
+        <h3 id="perfil-martin">Martín J. Oberto</h3>
+        <p><strong>Infraestructura y Desarrollo TI</strong><br><span lang="en">IT Infrastructure &amp; Development</span></p>
+      </div>
+      <p>Responsable e impulsor de Astra Pulse, Martín asesora en equipamiento informático y arma equipos y estaciones de trabajo según las tareas de cada persona o empresa. Su experiencia en infraestructura tecnológica y soporte técnico orienta el diagnóstico, la elección de componentes y el desarrollo de soluciones.</p>
+    </article>
     <p class="story-signature">Hardware pensado para vos.</p>
   </section>
   <section id="contacto" class="contact-star"><div class="wrap block"><div class="row"><div><h2>Encontremos la tecnología adecuada para vos.</h2><p><strong>San Francisco, Córdoba</strong><br>Lunes a viernes de 9 a 18 h</p></div><a class="button" id="waBottom" href="https://wa.me/5493564661474?text=Hola%20Astra%20Pulse%20%F0%9F%91%8B%0AQuisiera%20hacer%20una%20consulta%20por%20WhatsApp.%20Gracias!">Escribinos por WhatsApp <span aria-hidden="true">↗</span></a><a href="mailto:starpulse.contacto@gmail.com">Escribinos por correo</a></div><div class="contact-actions"><a data-compose="" data-request="Asesoramiento" href="mailto:starpulse.contacto@gmail.com?subject=Asesoramiento">Solicitar asesoramiento</a><a data-compose="" data-request="Cotización" href="mailto:starpulse.contacto@gmail.com?subject=Cotizaci%C3%B3n">Solicitar cotización</a></div><noscript><p>Al elegir un canal se abrirá WhatsApp o tu aplicación de correo. Podés completar el texto allí antes de enviarlo.</p></noscript><div id="preparar-consulta" class="contact-editor" tabindex="-1" hidden data-brand="Astra Pulse" data-phone="5493564661474" data-email="starpulse.contacto@gmail.com">
@@ -200,7 +208,9 @@
       <div class="contact-actions"><a data-chat>Abrir WhatsApp</a><a data-mail>Preparar correo</a><button type="button" data-copy>Copiar mensaje</button></div>
       <p role="status"></p></div></div></section>
 </main>
-<footer><div class="wrap row"><strong>© <span id="year"></span> Astra Pulse</strong><div class="footer-links" role="group" aria-label="Accesos rápidos"><a href="#productos">Productos</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a href="#top">Volver arriba ↑</a><a href="../index.html"><svg class="inicio-icono" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg>Inicio</a></div></div></footer>
+<footer><div class="wrap row"><strong class="footer-brand"><img src="../assets/astrapulse/isotipo.webp" width="240" height="164" alt="" loading="lazy">© <span id="year"></span> Astra Pulse</strong><div class="footer-links" role="group" aria-label="Accesos rápidos"><a href="#productos">Productos</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a href="#top">Volver arriba ↑</a><a href="../index.html"><svg class="inicio-icono" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg>Inicio</a></div></div>
+  <p class="wrap web-credit">Diseño y desarrollo web: Martín J. Oberto</p>
+</footer>
 <script src="../motion.js"></script>
 <script src="../explore.js"></script>
 <script src="../contacto.js"></script>
