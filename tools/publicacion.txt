@@ -53,6 +53,7 @@ kolossus/ilustraciones/infraestructura-384.webp
 kolossus/ilustraciones/infraestructura-620.webp
 kolossus/ilustraciones/marca-transparente.webp
 kolossus/ilustraciones/monograma.webp
+kolossus/ilustraciones/monograma-home.webp
 kolossus/ilustraciones/redes.webp
 kolossus/ilustraciones/sectores-1120.webp
 kolossus/ilustraciones/sectores-520.webp

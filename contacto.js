@@ -38,6 +38,15 @@
     whatsapp.href = "https://wa.me/" + person.dataset.phone + "?text=" + body;
     email.href = "mailto:" + person.dataset.email + "?subject=" + encodeURIComponent(brand + " · " + type.value) + "&body=" + body;
   }
+  recipient?.addEventListener("change", () => {
+    const { phone, email } = recipient.selectedOptions[0].dataset;
+    for (const link of document.querySelectorAll("a[data-business-link][href]")) {
+      const url = new URL(link.href);
+      const target = url.protocol === "mailto:" ? "mailto:" + email : "https://wa.me/" + phone;
+      link.href = target + url.search;
+    }
+    channels();
+  });
   function refresh() {
     if (!edited) draft.value = format();
     rebuild.hidden = !edited;

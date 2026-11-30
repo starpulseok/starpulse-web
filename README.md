@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 29 de noviembre de 2026
+## Estado del proyecto · 30 de noviembre de 2026
 
-**Último hito aprobado · Etapa 21C.7.** El encabezado presenta Inicio a la izquierda, el logo de la empresa activa en el centro y un único acceso a la otra empresa a la derecha.
+**Último hito aprobado · Etapa 21C.8.** Se renovaron las escenas de los perfiles y actividades, la portada de infraestructura y el isotipo del inicio. Darío es el contacto empresarial inicial de KOLOSSUS y Martín es el contacto comercial de Astra Pulse.
+
+**Respaldo anterior · [21C.7](https://github.com/starpulseok/starpulse-web/commit/19b4eb7bd32bfd34d8ef571e78baf81d9b2e66dc).** El encabezado presenta Inicio a la izquierda, el logo de la empresa activa en el centro y un único acceso a la otra empresa a la derecha.
 
 **Respaldo anterior · [Etapa 21C.6](https://github.com/starpulseok/starpulse-web/commit/5bd2a86aab24f3511a9551c7334a1ba8e04de57e).** Se renovaron el selector, la portada y las ilustraciones de KOLOSSUS. Astra Pulse presenta el perfil de Martín J. Oberto. Ambos pies incluyen el crédito de desarrollo.
 
@@ -150,3 +152,5 @@ Las plantillas HTML `plantilla-organizaciones` y `plantilla-proyectos` son inert
 Las ilustraciones de `kolossus/ilustraciones/` se generaron con ImageGen para el sitio. La portada y las cinco áreas de servicio usan modelos técnicos isométricos sobre fondo blanco. La franja de sectores muestra arquitectura esquemática conectada. Son composiciones conceptuales. Los pictogramas de sectores siguen en el HTML. Las imágenes se distribuyen en WebP con dimensiones explícitas; los recursos posteriores a la portada usan carga diferida.
 
 La marca transparente deriva de `assets/2024_LOGO_v1.01.png`: se extrajo el fondo blanco y se conservó la silueta azul. El crédito de desarrollo se mantiene como texto hasta que haya una URL de portafolio aprobada.
+
+Las doce escenas ilustrativas de 21C.8 se recortaron de una composición original generada con ImageGen para representar actividades en el centro de Argentina. La portada de infraestructura híbrida se generó por separado con ImageGen y se exportó en WebP a 384 y 620 px. El monograma transparente del inicio se recortó de la marca oficial para conservar detalle a mayor densidad de pantalla.

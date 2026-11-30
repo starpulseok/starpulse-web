@@ -240,12 +240,20 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               const chat = new URL(await card.locator(".chat").getAttribute("href"));
               const mail = new URL(await card.locator(".mail").getAttribute("href"));
               const meeting = new URL(await card.locator(".meet-link").getAttribute("href"));
-              assert.equal(chat.pathname, "/5493564661474");
-              assert.equal(mail.pathname, "martinjoberto@kolossus.com.ar");
+              assert.equal(chat.pathname, "/5493564663933");
+              assert.equal(mail.pathname, "dariooberto@kolossus.com.ar");
               assert.equal(chat.searchParams.get("text"), mail.searchParams.get("body"));
               assert(meeting.searchParams.get("body").includes("coordinar una reunión"));
               if (javaScriptEnabled) assert.equal(mail.searchParams.get("body"),await draft.inputValue());
               await summary.click();
+            }
+          }
+          const year = javaScriptEnabled ? await page.evaluate(() => new Date().getFullYear()) : 2026;
+          assert((await page.locator(".footer-brand").innerText()).includes("© " + year));
+          if (brand === "Kolossus") {
+            assert.match(await page.locator(".people article").first().innerText(), /Darío Julián Oberto/);
+            for (const link of await page.locator("#contacto > .contact-actions a").all()) {
+              assert.match(await link.getAttribute("href"), /5493564663933|dariooberto@kolossus/);
             }
           }
           const editor = page.locator(".contact-editor");
@@ -283,10 +291,13 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             await editor.locator("summary").click();
             await editor.locator('[data-field^="Nombre"]').fill("Sol & Río");
             if (brand === "Kolossus") {
-              await editor.locator("[data-recipient]").selectOption({label:"Esp. Ing. Darío Julián Oberto · Dirección e Ingeniería TI"});
+              assert.equal(await editor.locator("[data-recipient] option:checked").getAttribute("data-email"), "dariooberto@kolossus.com.ar");
+              await editor.locator("[data-recipient]").selectOption({label:"Martín Julián Oberto · Infraestructura y Desarrollo TI"});
               await editor.locator("[data-type]").selectOption("Reunión");
               assert.match(await draft.inputValue(), /coordinar una reunión/);
-              assert.equal(new URL(await editor.locator("[data-chat]").getAttribute("href")).pathname, "/5493564663933");
+              assert.equal(new URL(await editor.locator("[data-chat]").getAttribute("href")).pathname, "/5493564661474");
+              assert.equal(await page.locator("#contacto > .contact-actions a").nth(1).getAttribute("href"), "https://wa.me/5493564661474");
+              assert.equal(new URL(await editor.locator("[data-mail]").getAttribute("href")).pathname,"martinjoberto@kolossus.com.ar");
             } else {
               await editor.locator('[data-field="Cantidad de equipos o puestos"]').fill("3");
               await editor.locator('[data-field="Alternativas"]').selectOption("Notebook");
@@ -350,7 +361,9 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             await page.locator("summary").first().focus();
             await page.keyboard.press("Enter");
             assert.equal(await page.locator("details[open]").count(), 1);
-            await page.getByText("Volver a Astra Pulse").click();
+            await page.getByText("Volver arriba ↑").click();
+            assert.equal(new URL(page.url()).hash, "#inicio");
+            await changeBrand.click();
             assert.equal(page.url(), base + "astrapulse/index.html");
             await page.locator("footer").getByRole("link", {name:"Inicio",exact:true}).click();
             assert.equal(page.url(),base + "index.html");

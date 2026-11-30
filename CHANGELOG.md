@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Etapa 21C.8 · Refinamiento visual y comercial · 30 de noviembre de 2026
+
+- Isotipo oficial en la entrada, nueva portada de TI híbrida y doce escenas de actividad. Contactos iniciales por marca, año visible sin scripts y retorno al inicio de KOLOSSUS.
+
 ## Etapa 21C.7 · Simplificación del encabezado · 29 de noviembre de 2026
 
 - Encabezado con logo central y enlace directo a la otra empresa en ambas páginas.
