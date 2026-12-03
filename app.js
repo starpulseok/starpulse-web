@@ -7,6 +7,37 @@ const sections = Array.from(document.querySelectorAll('nav a[href^="#"]'), link 
   section: document.getElementById(link.hash.slice(1))
 })).filter(item => item.section);
 
+const menu = header?.querySelector(".section-menu");
+if (menu) {
+  const toggle = menu.querySelector("summary");
+  const nav = menu.closest("nav");
+  function closeMenu() { menu.open = false; }
+  document.addEventListener("click", event => {
+    if (!menu.open) return;
+    const link = event.target.closest("#section-links a");
+    if (link) {
+      closeMenu();
+      const target = document.getElementById(link.hash.slice(1));
+      if (target) {
+        if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
+        target.focus({ preventScroll:true });
+      }
+    } else if (!nav.contains(event.target)) closeMenu();
+  });
+  document.addEventListener("keydown", event => {
+    if (menu.open && event.key === "Escape") {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  nav.addEventListener("focusout", event => {
+    if (event.relatedTarget && !nav.contains(event.relatedTarget)) closeMenu();
+  });
+  matchMedia("(max-width:50rem)").addEventListener("change", closeMenu);
+  window.addEventListener("pageshow", closeMenu);
+  window.addEventListener("pagehide", closeMenu);
+}
+
 function updateNavigation() {
   header?.classList.toggle("scrolled", window.scrollY > 10);
   const marker = Math.max(header?.offsetHeight || 0, window.innerHeight * 0.35);

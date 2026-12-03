@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## Etapa 21C.10 · Navegación móvil y ciclo tecnológico · 3 de diciembre de 2026
+
+- Encabezado móvil con menú de secciones, navegación por teclado y enlaces HTML accesibles sin JavaScript.
+- Punta de retorno de Evolución a Necesidad centrada sobre la circunferencia y orientada según la tangente.
+
 ## Etapa 21C.9 · Tecnologías y plataformas de KOLOSSUS · 3 de diciembre de 2026
 
 - Refinamiento definitivo: revisión de Simple Icons, Devicon y SVG Logos; pictogramas funcionales para todas las tecnologías sin logo autorizado.

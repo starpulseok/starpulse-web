@@ -89,3 +89,11 @@ En el catálogo, `visual` indica la decisión gráfica; `brandGuide` y `visualNo
 El campo `concept` refiere a un dibujo de `conceptIcons`. El generador mantiene el HTML y el recurso local `kolossus/tecnologias/conceptos.svg`. La presencia de una marca en Simple Icons, Devicon o SVG Logos requiere comprobar también las condiciones del titular. Guardá la revisión gráfica separada de la clasificación institucional.
 
 Para reproducir el cierre de 21C.9, comprobá las 24 pruebas y los 86 archivos del inventario del preview. Revisá tanto las tarjetas visibles como los desplegables sin JavaScript. Actualizá la matriz de experiencia únicamente cuando Darío confirme una clasificación.
+
+## Encabezado y flecha del ciclo
+
+Los enlaces del encabezado se definen una sola vez por marca. Hasta 50 rem, el control Menú usa el estado nativo de `details` para mostrar el panel asociado. En pantallas de menos de 31 rem, el control ocupa una segunda fila para conservar los tamaños táctiles de Inicio y de los logos. Sin scripts, el visitante puede abrir y cerrar el panel con el mismo control. Con scripts, comprobá además Escape, el cierre exterior, la selección de sección y el regreso por historial.
+
+Como referencia del cierre de 21C.10, la altura del encabezado cerrado es de 103,4 px a 320, 390 y 430 px y de 55,4 px a 768 px, con el tamaño de texto predeterminado. Comprobá las 26 pruebas y los 86 archivos de publicación.
+
+En el SVG del ciclo, la flecha de retorno se construye con la punta en el origen local y el eje horizontal como tangente. La traslación la lleva al punto superior del círculo y la rotación de −30° alrededor del centro la ubica entre las etapas 06 y 01. Si cambia el radio, revisá el punto superior y ejecutá la prueba geométrica en las seis etapas.

@@ -10,6 +10,19 @@ const prefix = process.env.SITE_TEST_PREFIX || "/starpulse-web/";
 const mime = { html: "text/html; charset=utf-8", css: "text/css", js: "text/javascript", ico: "image/x-icon", svg: "image/svg+xml", txt: "text/plain", png: "image/png", jpg: "image/jpeg", webp: "image/webp" };
 const engine = process.env.BROWSER || "chromium";
 
+async function setMenu(page, open) {
+  const menu = page.locator(".section-menu");
+  if (await menu.isVisible() && await menu.evaluate(el => el.open) !== open) {
+    await menu.locator("summary").press("Enter");
+  }
+}
+async function selectSection(page, link) {
+  await setMenu(page, true);
+  await link.click();
+  await setMenu(page, false); // Con scripts desactivados se cierra desde el control nativo.
+}
+
+
 test("Navegación de las dos marcas bajo el prefijo del repositorio", async t => {
   const server = http.createServer((req, res) => {
     const pathname = new URL(req.url, "http://localhost").pathname;
@@ -65,6 +78,67 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
       }
     } finally { await audit.close(); }
   }
+  await t.test("Menú compacto, foco, historial y orientación horizontal", async () => {
+    const page = await browser.newPage({ viewport:{width:768,height:360}, hasTouch:true, reducedMotion:"reduce" });
+    try {
+      for (const brand of ["kolossus", "astrapulse"]) {
+        await page.goto(base + brand + "/");
+        const menu = page.locator(".section-menu");
+        const toggle = menu.locator("summary");
+        const links = page.locator("#section-links");
+        const header = page.locator(".header");
+        const closedHeight = (await header.boundingBox()).height;
+        assert(await links.isHidden());
+        await toggle.tap();
+        assert(await links.isVisible());
+        assert.equal((await header.boundingBox()).height, closedHeight);
+        const box = await links.boundingBox();
+        assert(box.y + box.height <= 360);
+        await page.keyboard.press("Escape");
+        assert(await toggle.evaluate(el => el === document.activeElement));
+        assert(await links.isHidden());
+        await toggle.tap();
+        await page.touchscreen.tap(740,320);
+        assert(await links.isHidden());
+        await toggle.press("Space");
+        await page.keyboard.press("Tab");
+        const first = links.locator("a").first();
+        assert(await first.evaluate(el => el === document.activeElement));
+        await page.keyboard.press("Enter");
+        assert(await links.isHidden());
+        const target = page.locator(await first.getAttribute("href"));
+        assert(await target.evaluate(el => el === document.activeElement));
+        assert((await target.boundingBox()).y >= closedHeight - 1);
+        await toggle.tap();
+        const previous = page.url();
+        const switchLink = page.locator(".switch-brand");
+        const destination = await switchLink.evaluate(link => link.href);
+        await switchLink.tap();
+        await page.waitForURL(destination, { waitUntil:"load" });
+        await page.goBack({ waitUntil:"domcontentloaded" });
+        await page.waitForURL(previous);
+        assert(await links.isHidden());
+      }
+    } finally { await page.close(); }
+  });
+  await t.test("La flecha de retorno sigue el radio y la tangente del ciclo", async () => {
+    const page = await browser.newPage({ viewport:{width:1440,height:900}, reducedMotion:"reduce" });
+    try {
+      await page.goto(base + "kolossus/#ciclo");
+      for (const link of await page.locator(".cycle-links a").all()) {
+        await link.click();
+        assert(await page.locator(".cycle-return").evaluate(path => {
+          const track = document.querySelector(".circuit .track");
+          const matrix = path.transform.baseVal.consolidate().matrix;
+          const tip = path.getPointAtLength(path.getTotalLength()/2).matrixTransform(matrix);
+          const dx = tip.x - track.cx.baseVal.value, dy = tip.y - track.cy.baseVal.value;
+          return Math.abs(Math.hypot(dx,dy) - track.r.baseVal.value) < .001 &&
+            Math.abs(dx*matrix.a + dy*matrix.b) < .001 && dx*matrix.b - dy*matrix.a > 0;
+        }));
+      }
+    } finally { await page.close(); }
+  });
+
   for (const width of [320, 360, 390, 430, 768, 1024, 1280, 1440, 1920]) {
     for (const javaScriptEnabled of [false, true]) {
       await t.test(width + " px, JavaScript " + javaScriptEnabled, async t => {
@@ -91,9 +165,6 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           await page.waitForLoadState("load");
           assert((await page.title()).toLowerCase().startsWith(brand.toLowerCase()));
           const navLinks = page.locator(".header nav a");
-          assert(await navLinks.evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 48 && a.getBoundingClientRect().width >= 48)));
-          assert(await navLinks.evaluateAll(links => links.every((a,i) => i === 0 ||
-            (document.getElementById(links[i-1].hash.slice(1)).compareDocumentPosition(document.getElementById(a.hash.slice(1))) & Node.DOCUMENT_POSITION_FOLLOWING))));
           assert(await page.evaluate(() => [...document.images].every(i => i.hasAttribute("alt") && i.hasAttribute("width") && i.hasAttribute("height"))));
           const height = (await page.locator(".header").boundingBox()).height;
           if (headerHeight !== undefined) assert(Math.abs(height - headerHeight) <= 1, "Altura estable entre empresas");
@@ -116,6 +187,11 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           assert.equal(await page.locator('script[src*="/gsap/"]').count(), 0);
           await page.keyboard.press("Tab");
           assert.match(await page.locator(":focus").innerText(), /Saltar al contenido/);
+          await setMenu(page, true);
+          assert(await navLinks.evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 48 && a.getBoundingClientRect().width >= 48)));
+          assert(await navLinks.evaluateAll(links => links.every((a,i) => i === 0 ||
+            (document.getElementById(links[i-1].hash.slice(1)).compareDocumentPosition(document.getElementById(a.hash.slice(1))) & Node.DOCUMENT_POSITION_FOLLOWING))));
+          await setMenu(page, false);
           for (const image of await page.locator("img[loading=lazy]:visible").all()) {
             await image.scrollIntoViewIfNeeded({ timeout: 5000 });
             const handle = await image.elementHandle();
@@ -162,8 +238,8 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             }
             assert(await page.locator("#explore-email").isVisible());
           } else {
-            await page.getByRole("navigation").getByRole("link", {name:"Trayectoria"}).click();
-            await page.getByRole("navigation").getByRole("link", { name:"Experiencia", exact:true }).click();
+            await selectSection(page, page.getByRole("navigation").getByRole("link", {name:"Trayectoria"}));
+            await selectSection(page, page.getByRole("navigation").getByRole("link", { name:"Experiencia", exact:true }));
             const sectors = page.locator("#experiencia h3");
             assert.deepEqual(await sectors.allTextContents(), ["Industria","Comercio","Agroindustria","Servicios profesionales","Salud","Educación","Instituciones"]);
             const applications = page.locator("#soluciones-practicas details");
@@ -229,7 +305,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               assert(await detail.locator("p").isHidden());
             }
             assert.equal(await history.getByText(/IS2ME/i).count(), 0);
-            await page.getByRole("navigation").getByRole("link", {name:"Equipo", exact:true}).click();
+            await selectSection(page, page.getByRole("navigation").getByRole("link", {name:"Equipo", exact:true}));
             const profiles = page.locator("#equipo article");
             assert.deepEqual(await profiles.locator("h3").allTextContents(), ["Esp. Ing. Darío J. Oberto","Martín J. Oberto"]);
             for (const profile of await profiles.all()) {
@@ -356,7 +432,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             await editor.locator("summary").click();
           }
           const first = page.locator('nav a[href^="#"]').first();
-          await first.click();
+          await selectSection(page, first);
           if (javaScriptEnabled) {
             await page.waitForFunction(() => document.querySelector('nav a[aria-current="location"]')?.hash === location.hash);
             assert.equal(await page.locator('nav [aria-current]').count(), 1);
@@ -395,9 +471,9 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               assert(new URL(href).searchParams.get("text").includes("empresa"));
             }
             assert(await page.getByText("Evolución tecnológica y transformación digital", { exact:true }).isVisible());
-            await page.locator("summary").first().focus();
+            await page.locator("main summary").first().focus();
             await page.keyboard.press("Enter");
-            assert.equal(await page.locator("details[open]").count(), 1);
+            assert.equal(await page.locator("main details[open]").count(), 1);
             await page.getByText("Volver arriba ↑").click();
             assert.equal(new URL(page.url()).hash, "#inicio");
             await changeBrand.click();

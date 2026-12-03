@@ -2,7 +2,9 @@
 
 ## Estado del proyecto · 3 de diciembre de 2026
 
-**Último hito aprobado · 21C.9.** La [sección de tecnologías y plataformas de KOLOSSUS](https://starpulseok.github.io/starpulse-web/kolossus/#tecnologias) presenta 65 tecnologías en ocho categorías. La matriz de clasificación queda pendiente de validación institucional.
+**Último hito aprobado · 21C.10.** Ambas marcas incorporan un menú compacto y KOLOSSUS ajusta la flecha de retorno del ciclo. Base de la etapa: [0281c79](https://github.com/starpulseok/starpulse-web/commit/0281c79616d5a1af27482497c9ea1a0695a0d41b).
+
+**Hito anterior · 21C.9.** La [sección de tecnologías y plataformas de KOLOSSUS](https://starpulseok.github.io/starpulse-web/kolossus/#tecnologias) presenta 65 tecnologías en ocho categorías. La matriz de clasificación queda pendiente de validación institucional.
 
 **Respaldo anterior · [21C.8](https://github.com/starpulseok/starpulse-web/commit/464af6f18e3c54149f9b2858234e2852425212ed).** Se renovaron las escenas de los perfiles y actividades, la portada de infraestructura y el isotipo del inicio. Darío es el contacto empresarial inicial de KOLOSSUS y Martín es el contacto comercial de Astra Pulse.
 
