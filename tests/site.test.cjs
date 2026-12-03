@@ -197,8 +197,13 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
                 assert(await first.isVisible());
                 for (const image of await extra.locator("img").all()) {
                   await image.scrollIntoViewIfNeeded();
-                  await image.evaluate(img => img.decode());
-                  assert(await image.evaluate(img => img.naturalWidth > 0));
+                  const handle = await image.elementHandle();
+                  try {
+                    await page.waitForFunction(img => img.complete && img.naturalWidth > 0 && img.naturalHeight > 0,
+                      handle, { timeout: 8000 });
+                  } finally {
+                    await handle.dispose();
+                  }
                 }
                 await page.keyboard.press("Space");
                 assert(await first.isHidden());
