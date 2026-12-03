@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## Etapa 21C.9 · Tecnologías y plataformas de KOLOSSUS · 3 de diciembre de 2026
+
+- Refinamiento definitivo: revisión de Simple Icons, Devicon y SVG Logos; pictogramas funcionales para todas las tecnologías sin logo autorizado.
+- Complemento visual: más logos oficiales servidos localmente, pictogramas de protocolos y fuentes por tecnología.
+- Ocho categorías tecnológicas en KOLOSSUS con contenido estático, pictogramas y desplegables accesibles.
+
 ## Etapa 21C.8 · Refinamiento visual y comercial · 30 de noviembre de 2026
 
 - Isotipo oficial en la entrada, nueva portada de TI híbrida y doce escenas de actividad. Contactos iniciales por marca, año visible sin scripts y retorno al inicio de KOLOSSUS.

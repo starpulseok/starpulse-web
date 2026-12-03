@@ -1,0 +1,826 @@
+{
+  "title": "Tecnologías y plataformas",
+  "intro": "Integramos tecnologías abiertas y propietarias, seleccionadas según las necesidades de cada organización.",
+  "notice": "Las tecnologías y plataformas se seleccionan según los requerimientos y el alcance de cada proyecto. Las marcas corresponden a sus respectivos titulares.",
+  "states": [
+    "Uso habitual",
+    "Antecedentes y experiencia previa",
+    "En evaluación",
+    "Alternativa disponible para futuros proyectos",
+    "Pendiente de clasificación"
+  ],
+  "categories": [
+    {
+      "title": "Equipamiento e infraestructura",
+      "description": "Servidores, estaciones de trabajo, almacenamiento y alimentación protegida.",
+      "concepts": "Servidores, estaciones de trabajo, almacenamiento y UPS.",
+      "icon": "M3 4h18v6H3z M3 14h18v6H3z M6 7h1m-1 10h1m7-10h4m-4 10h4",
+      "technologies": [
+        {
+          "name": "Dell",
+          "source": "https://www.dell.com",
+          "type": "Marca",
+          "brandGuide": "https://www.dell.com/en-us/legal/lp/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "servidor",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "HP",
+          "source": "https://www.hp.com",
+          "type": "Marca",
+          "brandGuide": "https://www.hp.com/us-en/terms-of-use.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "puesto",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "HPE",
+          "source": "https://www.hpe.com",
+          "type": "Marca",
+          "brandGuide": "https://www.hpe.com/us/en/about/legal/terms-of-use.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "bastidor",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Lenovo",
+          "source": "https://www.lenovo.com",
+          "type": "Marca",
+          "brandGuide": "https://www.lenovo.com/us/en/legal/copytrade",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "puesto",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Intel",
+          "source": "https://www.intel.com",
+          "type": "Marca",
+          "brandGuide": "https://www.intel.com/content/www/us/en/support/articles/000015080/programs.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "procesador",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "AMD",
+          "source": "https://www.amd.com",
+          "type": "Marca",
+          "brandGuide": "https://www.amd.com/en/legal/terms-and-conditions/media-library.html",
+          "visualNote": "La licencia de medios se limita a productos que incorporan procesadores AMD.",
+          "visual": "Icono conceptual",
+          "concept": "procesador",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Kingston",
+          "source": "https://www.kingston.com",
+          "type": "Marca",
+          "brandGuide": "https://www.kingston.com/en/kingstonconnect/products",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "memoria",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "NVIDIA",
+          "source": "https://www.nvidia.com",
+          "type": "Marca",
+          "brandGuide": "https://www.nvidia.com/content/dam/en-zz/Solutions/about-us/documents/NVIDIA-Trademark-and-Logo-Usage-Guidelines.pdf",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "graficos",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Samsung",
+          "source": "https://www.samsung.com",
+          "type": "Marca",
+          "brandGuide": "https://www.samsung.com/us/common/legal/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "disco",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Western Digital",
+          "source": "https://www.westerndigital.com",
+          "type": "Marca",
+          "brandGuide": "https://www.westerndigital.com/en-gb/legal/terms-of-use",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "disco",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Seagate",
+          "source": "https://www.seagate.com/products/data-storage-systems/",
+          "type": "Marca",
+          "brandGuide": "https://www.seagate.com/legal/website-use-terms-and-conditions/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "disco",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "APC",
+          "source": "https://www.se.com/us/en/product-category/8000-uninterruptible-power-supply-ups/",
+          "type": "Marca",
+          "brandGuide": "https://www.se.com/ww/en/about-us/legal/terms-of-use/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "energia",
+          "logoReview": "Logotipo pendiente de verificación"
+        }
+      ],
+      "featured": [
+        "Dell",
+        "HP",
+        "HPE",
+        "Lenovo"
+      ]
+    },
+    {
+      "title": "Sistemas y plataformas",
+      "description": "Sistemas operativos, virtualización y contenedores. Entornos on-premise, cloud e híbridos.",
+      "concepts": "Infraestructura local, virtualización, contenedores y entornos híbridos.",
+      "icon": "M2 8l10-5 10 5-10 5z M3 12l9 5 9-5 M3 16l9 5 9-5",
+      "technologies": [
+        {
+          "name": "Windows Server",
+          "source": "https://www.microsoft.com/windows-server",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "servidor",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Debian",
+          "source": "https://www.debian.org/logos/",
+          "logo": "debian.svg",
+          "type": "Producto, proyecto o plataforma",
+          "assetSource": "https://www.debian.org/logos/openlogo-nd.svg",
+          "brandGuide": "https://www.debian.org/logos/",
+          "brandLink": "https://www.debian.org/",
+          "visualNote": "Logo de uso abierto bajo CC BY-SA 3.0. Atribución en créditos.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Ubuntu",
+          "source": "https://ubuntu.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://canonical.com/legal/intellectual-property-policy",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "sistema",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "VirtualBox",
+          "source": "https://www.oracle.com/virtualization/virtualbox/",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.oracle.com/legal/logos.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "virtual",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Hyper-V",
+          "source": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "virtual",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Proxmox",
+          "source": "https://www.proxmox.com",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "proxmox.svg",
+          "assetSource": "https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip",
+          "brandGuide": "https://www.proxmox.com/en/about/company-details/media-kit",
+          "brandLink": "https://www.proxmox.com",
+          "visualNote": "Marca del fabricante, con enlace al titular y presencia secundaria.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Docker",
+          "source": "https://www.docker.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.docker.com/legal/trademark-guidelines/",
+          "visualNote": "La guía requiere autorización gráfica para este tipo de uso.",
+          "visual": "Icono conceptual",
+          "concept": "contenedor",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Apache",
+          "source": "https://httpd.apache.org",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "apache.webp",
+          "assetSource": "https://httpd.apache.org/images/httpd_logo_400.png",
+          "brandGuide": "https://www.apache.org/foundation/marks/",
+          "brandLink": "https://httpd.apache.org/",
+          "visualNote": "Logo del proyecto utilizado como enlace a Apache HTTP Server.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "NGINX",
+          "source": "https://nginx.org",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://nginx.org/en/enterprise.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "pasarela",
+          "logoReview": "Logotipo pendiente de verificación"
+        }
+      ],
+      "featured": [
+        "Windows Server",
+        "Debian",
+        "Proxmox",
+        "Apache"
+      ]
+    },
+    {
+      "title": "Redes y conectividad",
+      "description": "Redes cableadas e inalámbricas, segmentación, VPN, interconexión de sedes y accesos remotos seguros.",
+      "concepts": "LAN, Wi-Fi, VPN e interconexión.",
+      "icon": "M9 3h6v5H9z M3 16h6v5H3z M15 16h6v5h-6z M12 8v4m-6 4v-4h12v4",
+      "technologies": [
+        {
+          "name": "TP-Link",
+          "source": "https://www.tp-link.com",
+          "type": "Marca",
+          "brandGuide": "https://www.tp-link.com/us/press/news/17086/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "red",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Omada",
+          "source": "https://www.omadanetworks.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.omadanetworks.com/nordic/landing/new-omada/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "gestion",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "MikroTik",
+          "source": "https://mikrotik.com",
+          "type": "Marca",
+          "logo": "mikrotik.svg",
+          "assetSource": "https://mikrotik.com/logo/library/logo/SVG/MT_Black.svg",
+          "brandGuide": "https://mikrotik.com/logo",
+          "brandLink": "https://mikrotik.com/",
+          "visualNote": "Variante primaria negra con espacio libre alrededor.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Ubiquiti",
+          "source": "https://ui.com",
+          "type": "Marca",
+          "brandGuide": "https://dl.ui.com/compliance/Trademark_Guidelines_v2.pdf",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "red",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Cisco",
+          "source": "https://www.cisco.com",
+          "type": "Marca",
+          "brandGuide": "https://www.cisco.com/c/en/us/about/brand-center/logo-usage-guidelines.html",
+          "visualNote": "La guía restringe el uso corporativo por terceros.",
+          "visual": "Icono conceptual",
+          "concept": "red",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Tailscale",
+          "source": "https://tailscale.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://tailscale.com/press",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "vpn",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "ZeroTier",
+          "source": "https://www.zerotier.com",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "zerotier.svg",
+          "assetSource": "https://www.zerotier.com/wp-content/uploads/2026/05/ZeroTier-Gold-and-Black-Logo-Filled.svg",
+          "brandGuide": "https://www.zerotier.com/media-kit/",
+          "brandLink": "https://www.zerotier.com/",
+          "visualNote": "Logo primario dorado y negro para fondo claro del kit de comunicación.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "OpenVPN",
+          "source": "https://openvpn.net",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://openvpn.net/legal/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "vpn",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Cloudflare",
+          "source": "https://www.cloudflare.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.cloudflare.com/trademark/",
+          "visualNote": "Referencia en texto; la guía requiere permiso escrito para el logo.",
+          "visual": "Icono conceptual",
+          "concept": "pasarela",
+          "logoReview": "Identificación mediante texto"
+        }
+      ],
+      "featured": [
+        "TP-Link",
+        "Omada",
+        "MikroTik",
+        "ZeroTier"
+      ]
+    },
+    {
+      "title": "Edge Computing e IIoT",
+      "description": "Servidores Edge, conectividad industrial, procesamiento local de datos e integración IT/OT.",
+      "concepts": "Edge Computing, PLC, IoT, IIoT e integración IT/OT.",
+      "icon": "M6 6h12v12H6z M9 9h6v6H9z M9 2v4m6-4v4m-6 12v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4",
+      "technologies": [
+        {
+          "name": "Windows IoT",
+          "source": "https://learn.microsoft.com/windows/iot/",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "sistema",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Arduino",
+          "source": "https://www.arduino.cc",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.arduino.cc/en/trademark/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "placa",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "ESP32 / Espressif",
+          "source": "https://www.espressif.com",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "espressif.svg",
+          "assetSource": "https://www.espressif.com/sites/all/themes/espressif/images/logo-guidelines/Espressif-PressKit.zip",
+          "brandGuide": "https://www.espressif.com/en/about-espressif/logo-guidelines",
+          "brandLink": "https://www.espressif.com/",
+          "visualNote": "Identidad de Espressif, variante horizontal estándar en inglés; aviso de titularidad en créditos.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Raspberry Pi",
+          "source": "https://www.raspberrypi.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.raspberrypi.com/trademark-rules/",
+          "visualNote": "El permiso de venta corresponde a fichas individuales de productos genuinos.",
+          "visual": "Icono conceptual",
+          "concept": "placa",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Siemens",
+          "source": "https://www.siemens.com",
+          "type": "Marca",
+          "brandGuide": "https://www.siemens.com/en-us/terms-of-use/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "control",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Schneider Electric",
+          "source": "https://www.se.com",
+          "type": "Marca",
+          "brandGuide": "https://www.se.com/ww/en/about-us/legal/terms-of-use/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "control",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "MQTT",
+          "source": "https://mqtt.org",
+          "type": "Protocolo",
+          "brandGuide": "https://mqtt.org/faq/",
+          "visualNote": "Pictograma propio que representa el concepto, acompañado por la denominación.",
+          "visual": "Icono conceptual",
+          "concept": "mqtt"
+        },
+        {
+          "name": "OPC UA",
+          "source": "https://opcfoundation.org",
+          "type": "Estándar de interoperabilidad",
+          "brandGuide": "https://opcfoundation.org/",
+          "visualNote": "Pictograma propio que representa el concepto, acompañado por la denominación.",
+          "visual": "Icono conceptual",
+          "concept": "opc-ua"
+        },
+        {
+          "name": "Modbus",
+          "source": "https://www.modbus.org",
+          "type": "Protocolo",
+          "brandGuide": "https://www.modbus.org/",
+          "visualNote": "Pictograma propio que representa el concepto, acompañado por la denominación.",
+          "visual": "Icono conceptual",
+          "concept": "modbus"
+        },
+        {
+          "name": "Node-RED",
+          "source": "https://nodered.org/about/resources/",
+          "logo": "node-red.svg",
+          "type": "Producto, proyecto o plataforma",
+          "assetSource": "https://nodered.org/about/resources/media/node-red-hexagon.svg",
+          "brandGuide": "https://nodered.org/about/resources/",
+          "brandLink": "https://nodered.org/",
+          "visualNote": "Identificación del proyecto y enlace a su sitio conforme a la política de OpenJS.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Grafana",
+          "source": "https://grafana.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://grafana.com/trademark-policy/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "gestion",
+          "logoReview": "Logotipo pendiente de verificación"
+        }
+      ],
+      "note": "Línea en evolución",
+      "featured": [
+        "Arduino",
+        "ESP32 / Espressif",
+        "MQTT",
+        "Node-RED"
+      ]
+    },
+    {
+      "title": "Datos y aplicaciones",
+      "description": "Motores de bases de datos, servidores de aplicaciones e integración de sistemas.",
+      "concepts": "Bases de datos, aplicaciones e integración de sistemas.",
+      "icon": "M4 6c0-4 16-4 16 0s-16 4-16 0z M4 6v12c0 4 16 4 16 0V6 M4 12c0 4 16 4 16 0",
+      "technologies": [
+        {
+          "name": "MySQL",
+          "source": "https://www.mysql.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.mysql.com/about/legal/trademark.html",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "base",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "PostgreSQL",
+          "source": "https://www.postgresql.org/about/policies/trademarks/",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.postgresql.org/about/policies/trademarks/",
+          "visualNote": "La guía pide separar el logo de otras marcas.",
+          "visual": "Icono conceptual",
+          "concept": "base",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Microsoft SQL Server",
+          "source": "https://www.microsoft.com/sql-server",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "datos-servidor",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "MariaDB",
+          "source": "https://mariadb.org",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://mariadb.com/trademarks/",
+          "visualNote": "La licencia del logo de la Fundación corresponde a esa entidad; falta validar el gráfico del producto.",
+          "visual": "Icono conceptual",
+          "concept": "base",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "SQLite",
+          "source": "https://sqlite.org",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.sqlite.org/copyright.html",
+          "visualNote": "La declaración de dominio público consultada cubre código y documentación.",
+          "visual": "Icono conceptual",
+          "concept": "datos-locales",
+          "logoReview": "Identificación mediante texto"
+        }
+      ],
+      "featured": [
+        "MySQL",
+        "PostgreSQL",
+        "Microsoft SQL Server",
+        "MariaDB",
+        "SQLite"
+      ]
+    },
+    {
+      "title": "Protección y continuidad operativa",
+      "description": "Redundancia, respaldos, recuperación de información, monitoreo y protección de infraestructura.",
+      "concepts": "RAID, backups, recuperación, monitoreo, seguridad y control de accesos.",
+      "icon": "M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6",
+      "technologies": [
+        {
+          "name": "rsync",
+          "source": "https://rsync.samba.org",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://rsync.samba.org/",
+          "visualNote": "El proyecto publica el software bajo GPL; falta identificar un recurso gráfico autorizado.",
+          "visual": "Icono conceptual",
+          "concept": "sincronizar",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Proxmox Backup Server",
+          "source": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "proxmox.svg",
+          "assetSource": "https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip",
+          "brandGuide": "https://www.proxmox.com/en/about/company-details/media-kit",
+          "brandLink": "https://www.proxmox.com",
+          "visualNote": "Marca del fabricante, con enlace al titular y presencia secundaria.",
+          "visual": "Logotipo oficial incorporado"
+        }
+      ],
+      "methods": [
+        "RAID",
+        "Respaldos",
+        "Recuperación",
+        "Monitoreo",
+        "Seguridad",
+        "Control de accesos"
+      ],
+      "featured": [
+        "rsync",
+        "Proxmox Backup Server"
+      ]
+    },
+    {
+      "title": "Cloud y colaboración",
+      "description": "Servicios en la nube, productividad, correo corporativo, gestión documental y colaboración.",
+      "concepts": "Cloud Computing, correo, sincronización y colaboración.",
+      "icon": "M7 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11z",
+      "technologies": [
+        {
+          "name": "Google Workspace",
+          "source": "https://workspace.google.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://about.google/brand-resource-center/products-and-services/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "colaborar",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Microsoft 365",
+          "source": "https://www.microsoft.com/microsoft-365",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "colaborar",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Dropbox",
+          "source": "https://www.dropbox.com",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "dropbox.svg",
+          "assetSource": "https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e",
+          "brandGuide": "https://www.dropbox.com/branding",
+          "brandLink": "https://www.dropbox.com/",
+          "visualNote": "Uso documentado de Dropbox y enlace al sitio del titular.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Nextcloud",
+          "source": "https://nextcloud.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://nextcloud.com/trademarks/",
+          "visualNote": "La promoción comercial de servicios requiere permiso.",
+          "visual": "Icono conceptual",
+          "concept": "sincronizar",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Microsoft Azure",
+          "source": "https://azure.microsoft.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "nube",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Amazon AWS",
+          "source": "https://aws.amazon.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://aws.amazon.com/terms/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "nube",
+          "logoReview": "Identificación mediante texto"
+        },
+        {
+          "name": "Google Cloud",
+          "source": "https://cloud.google.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://about.google/brand-resource-center/products-and-services/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "nube",
+          "logoReview": "Logotipo pendiente de verificación"
+        }
+      ],
+      "featured": [
+        "Google Workspace",
+        "Microsoft 365",
+        "Dropbox",
+        "Nextcloud"
+      ]
+    },
+    {
+      "title": "IA y automatización",
+      "description": "Inteligencia artificial local y cloud, asistentes, agentes inteligentes, integración y automatización de procesos.",
+      "concepts": "IA, servidores de IA local, automatización y agentes inteligentes.",
+      "icon": "M3 4h6v6H3z M15 14h6v6h-6z M6 10v7h9 M14 4h5v5 M19 4l-6 6",
+      "technologies": [
+        {
+          "name": "OpenAI / ChatGPT",
+          "source": "https://openai.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://openai.com/brand/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "asistente",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Anthropic / Claude",
+          "source": "https://www.anthropic.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.anthropic.com/legal",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "asistente",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Google Gemini",
+          "source": "https://gemini.google.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://about.google/brand-resource-center/products-and-services/",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "asistente",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "source": "https://copilot.microsoft.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "asistente",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "LM Studio",
+          "source": "https://lmstudio.ai",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "lm-studio.webp",
+          "assetSource": "https://lmstudio.ai/assets/marketing/brand/download/logos/lm-studio-icon-color.png",
+          "brandGuide": "https://lmstudio.ai/brand",
+          "brandLink": "https://lmstudio.ai/",
+          "visualNote": "Icono en color para referencia al producto.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Ollama",
+          "source": "https://ollama.com",
+          "type": "Producto, proyecto o plataforma",
+          "brandGuide": "https://ollama.com/terms",
+          "visualNote": "Uso gráfico en esta presentación comercial pendiente de verificación.",
+          "visual": "Icono conceptual",
+          "concept": "modelo-local",
+          "logoReview": "Logotipo pendiente de verificación"
+        },
+        {
+          "name": "Python",
+          "source": "https://www.python.org/community/logos/",
+          "type": "Lenguaje",
+          "logo": "python.webp",
+          "assetSource": "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png",
+          "brandGuide": "https://www.python.org/psf/trademarks/",
+          "brandLink": "https://www.python.org/",
+          "visualNote": "Identificación nominativa del lenguaje con el símbolo suministrado por la PSF.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "GitHub",
+          "source": "https://github.com",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "github.svg",
+          "assetSource": "https://brand.github.com/GitHub_Logos.zip",
+          "brandGuide": "https://github.com/logos",
+          "brandLink": "https://github.com/",
+          "visualNote": "Invertocat negro con margen oficial como enlace a GitHub.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "n8n",
+          "source": "https://n8n.io",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "n8n.svg",
+          "assetSource": "https://guidelines.n8n.design/downloads/logo/lockup/n8n-logo-black-accent.svg",
+          "brandGuide": "https://guidelines.n8n.design/logo",
+          "brandLink": "https://n8n.io/",
+          "visualNote": "Lockup oficial negro y coral sobre fondo claro. Recurso para publicaciones del kit de prensa.",
+          "visual": "Logotipo oficial incorporado"
+        },
+        {
+          "name": "Node.js",
+          "source": "https://nodejs.org",
+          "type": "Producto, proyecto o plataforma",
+          "logo": "nodejs.svg",
+          "assetSource": "https://nodejs.org/static/logos/nodejsHex.svg",
+          "brandGuide": "https://trademark-policy.openjsf.org/",
+          "brandLink": "https://nodejs.org/",
+          "visualNote": "Hexágono oficial como enlace al proyecto.",
+          "visual": "Logotipo oficial incorporado"
+        }
+      ],
+      "featured": [
+        "OpenAI / ChatGPT",
+        "LM Studio",
+        "Python",
+        "GitHub",
+        "n8n"
+      ]
+    }
+  ],
+  "conceptIcons": {
+    "servidor": "M3 4h18v7H3z M3 14h18v6H3z M6 8h1m-1 9h1m6-9h5m-5 9h5",
+    "puesto": "M2 4h20v13H2z M12 17v3m-5 1h10",
+    "bastidor": "M5 3h14v18H5z M8 7h8M8 12h8M8 17h8",
+    "procesador": "M6 6h12v12H6z M9 9h6v6H9z M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3",
+    "memoria": "M2 7h20v10H2z M5 10h4v4H5z M12 10h5v4h-5z M5 17v2m4-2v2m4-2v2m4-2v2",
+    "graficos": "M2 6h19v11H3V5 M6 17v2h7v-2 M17 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z",
+    "disco": "M5 4h14l3 11v4H2v-4z M2 15h20 M16 17h3",
+    "energia": "M5 3h14v18H5z M9 6h6 M13 9l-4 5h4l-2 4",
+    "sistema": "M2 4h20v16H2z M2 9h20 M5 6.5h1m2 0h1 M6 12l3 2-3 2m5 1h5",
+    "virtual": "M3 4h14v10H3z M7 14v4h14V8h-4",
+    "contenedor": "M2 6h20v13H2z M6 9v7m4-7v7m4-7v7m4-7v7",
+    "pasarela": "M3 11h7v6H3z M14 3h7v5h-7z M14 16h7v5h-7z M10 14h2V6h2m-2 8v4h2",
+    "red": "M2 12h20v7H2z M6 15h1m3 0h1m3 0h1m3 0h1 M5 12V5m14 7V5",
+    "gestion": "M3 4h18v14H3z M6 13l3-3 3 2 5-5 M8 21h8",
+    "vpn": "M4 10h16v11H4z M8 10V7a4 4 0 0 1 8 0v3 M12 14v3",
+    "placa": "M3 5h18v14H3z M7 9h6v6H7z M16 8v2m0 3v2 M6 19v2m4-2v2m4-2v2",
+    "control": "M3 3h18v18H3z M7 7h10M7 11h10M7 15v3m5-3v3m5-3v3",
+    "base": "M4 6c0-4 16-4 16 0s-16 4-16 0z M4 6v12c0 4 16 4 16 0V6 M4 12c0 4 16 4 16 0",
+    "datos-servidor": "M3 4h18v7H3z M3 14h18v6H3z M6 7h2m-2 10h2m4-10h6m-6 10h6",
+    "datos-locales": "M5 2h9l5 5v15H5z M14 2v6h5 M8 12h8m-8 4h8",
+    "sincronizar": "M3 9a9 9 0 0 1 15-4l2 2m0-5v5h-5 M21 15a9 9 0 0 1-15 4l-2-2m0 5v-5h5",
+    "colaborar": "M3 5h13v11H9l-4 3v-3H3z M16 9h5v11h-3v2l-4-2h-4",
+    "nube": "M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.6 5.6 0 0 1 0 11z",
+    "asistente": "M3 4h18v13H9l-5 4v-4H3z M7 9h10m-10 4h6",
+    "modelo-local": "M3 4h18v13H3z M8 21h8m-4-4v4 M8 9l4-2 4 2-4 3z",
+    "mqtt": "M4 6h6v4H4z M14 15h6v4h-6z M7 10v5h4m-2-2 2 2-2 2 M17 14V8h-4m2-2-2 2 2 2",
+    "opc-ua": "M3 5h7v6H3z M14 13h7v6h-7z M10 8h6v5 M7 11v5h7",
+    "modbus": "M3 4h5v5H3z M16 4h5v5h-5z M9 15h6v5H9z M5.5 9v3h13V9 M12 12v3"
+  }
+}

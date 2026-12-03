@@ -77,3 +77,15 @@ En el preview, `starpulse/index.html` deriva a la página comercial vigente. Con
 Para el alojamiento definitivo, preparar dos coincidencias exactas en el origen anterior: `/starpulse/` y `/starpulse/index.html`. Ambas deben responder HTTP 301 hacia la URL comercial aprobada, conservando la consulta y sin añadir un fragmento al destino. Adaptar el prefijo si el sitio vive en un subdirectorio. Verificar el encabezado Location y los marcadores antes de habilitar la regla. La redirección HTTP queda pendiente de la aprobación del alojamiento.
 
 En KOLOSSUS, mantené a Darío como primer destinatario en las tarjetas, el selector y los enlaces empresariales del HTML. Verificá los dos canales al elegir a Martín y preservá los enlaces individuales de las tarjetas. En Astra Pulse, mantené el WhatsApp de Martín y el correo comercial aprobado. Actualizá el año de respaldo del HTML en ambos pies al cambiar de año. Al renovar las ilustraciones, documentá su procedencia en el README y revisá juntas las doce escenas para detectar repeticiones antes de exportarlas.
+
+## Catálogo tecnológico de KOLOSSUS
+
+Editá las categorías y tecnologías en `tools/tecnologias.json`. El campo opcional `state` requiere confirmación institucional y debe coincidir con uno de los cinco valores de `states`. Su ausencia significa pendiente de clasificación. El HTML público solo enumera las opciones.
+
+Ejecutá `node tools/tecnologias.cjs` y después `node tools/tecnologias.cjs --check`. Conservá los nombres visibles y el orden editorial. Para incorporar un logo, verificá el uso permitido por su titular, revisá los elementos y atributos del SVG, guardalo en `kolossus/tecnologias/` y actualizá los créditos y el inventario. La página publicada utiliza el fragmento HTML ya generado.
+
+En el catálogo, `visual` indica la decisión gráfica; `brandGuide` y `visualNote` documentan su fundamento. Para un logo se requieren también el archivo local, `assetSource` y `brandLink`. Usá `featured` para elegir las tecnologías visibles al inicio. Revisá las condiciones del titular antes de sustituir un recurso y conservá el nombre accesible en HTML. Los enlaces opcionales al titular solo se abren por acción del visitante.
+
+El campo `concept` refiere a un dibujo de `conceptIcons`. El generador mantiene el HTML y el recurso local `kolossus/tecnologias/conceptos.svg`. La presencia de una marca en Simple Icons, Devicon o SVG Logos requiere comprobar también las condiciones del titular. Guardá la revisión gráfica separada de la clasificación institucional.
+
+Para reproducir el cierre de 21C.9, comprobá las 24 pruebas y los 86 archivos del inventario del preview. Revisá tanto las tarjetas visibles como los desplegables sin JavaScript. Actualizá la matriz de experiencia únicamente cuando Darío confirme una clasificación.

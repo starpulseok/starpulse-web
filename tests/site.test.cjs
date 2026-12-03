@@ -7,7 +7,7 @@ const engines = require("playwright-core");
 
 const root = path.resolve(process.env.SITE_TEST_ROOT || path.join(__dirname, ".."));
 const prefix = process.env.SITE_TEST_PREFIX || "/starpulse-web/";
-const mime = { html: "text/html; charset=utf-8", css: "text/css", js: "text/javascript", ico: "image/x-icon", png: "image/png", jpg: "image/jpeg", webp: "image/webp" };
+const mime = { html: "text/html; charset=utf-8", css: "text/css", js: "text/javascript", ico: "image/x-icon", svg: "image/svg+xml", txt: "text/plain", png: "image/png", jpg: "image/jpeg", webp: "image/webp" };
 const engine = process.env.BROWSER || "chromium";
 
 test("Navegación de las dos marcas bajo el prefijo del repositorio", async t => {
@@ -122,7 +122,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             await page.waitForFunction(img => img.complete && img.naturalWidth > 0, handle, { timeout: 8000 });
             await handle.dispose();
           }
-          await page.waitForFunction(() => [...document.images].filter(img => img.getClientRects().length)
+          await page.waitForFunction(() => [...document.images].filter(img => img.getClientRects().length && !img.closest("details:not([open])"))
             .every(img => img.complete && img.naturalWidth > 0), null, { timeout: 8000 });
           assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), await page.evaluate(() => JSON.stringify({width: innerWidth, scroll:document.documentElement.scrollWidth, elements:[...document.querySelectorAll("body *")].filter(el => el.getBoundingClientRect().right > innerWidth).map(el => [el.tagName,el.className,Math.round(el.getBoundingClientRect().right)]).slice(0,15)})));
           assert(await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')]
@@ -176,11 +176,43 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               assert(await item.locator("p").isHidden());
             }
             const tech = page.locator("#tecnologias");
-            assert.equal(await tech.locator("dt").count(), 5);
-            for (const term of ["Microsoft Windows","GNU/Linux","TP-Link Omada","Tailscale","Google Workspace","Dropbox","ChatGPT (OpenAI) en proyectos piloto"]) {
-              assert((await tech.innerText()).includes(term));
+            const categories = require("../tools/tecnologias.json").categories;
+            const cards = tech.locator(".tech-card");
+            assert.equal(await cards.count(), 8);
+            assert.deepEqual(await cards.locator("h3").allTextContents(), categories.map(c => c.title));
+            for (const [index, card] of (await cards.all()).entries()) {
+              const { technologies, featured } = categories[index];
+              assert.deepEqual(await card.locator(":scope > ul li").allTextContents(), featured);
+              assert.deepEqual(await card.locator("details li").allTextContents(), technologies.filter(t => !featured.includes(t.name)).map(t => t.name));
+              for (const item of technologies.filter(t => t.concept)) {
+                const pictogram = card.locator("li").filter({ has: page.locator('use[href="tecnologias/conceptos.svg#' + item.concept + '"]') });
+                assert((await pictogram.allTextContents()).includes(item.name));
+              }
+              const extra = card.locator("details");
+              if (await extra.count()) {
+                const first = extra.locator("li").first();
+                assert(await first.isHidden());
+                await extra.locator("summary").focus();
+                await page.keyboard.press("Enter");
+                assert(await first.isVisible());
+                for (const image of await extra.locator("img").all()) {
+                  await image.scrollIntoViewIfNeeded();
+                  await image.evaluate(img => img.decode());
+                  assert(await image.evaluate(img => img.naturalWidth > 0));
+                }
+                await page.keyboard.press("Space");
+                assert(await first.isHidden());
+              }
+              for (const logo of await card.locator("img").all()) {
+                assert.equal(await logo.getAttribute("alt"), "");
+                const owner = logo.locator("..");
+                const name = await owner.textContent();
+                const item = technologies.find(t => t.name === name);
+                assert.equal(await owner.getAttribute("href"), item.brandLink);
+                assert((await page.request.get(new URL(await logo.getAttribute("src"), page.url()).href)).ok());
+              }
             }
-            assert.equal(await tech.getByRole("link").getAttribute("href"), "#contacto");
+            assert.equal(await tech.getByRole("link",{name:"Conversar sobre mi organización"}).getAttribute("href"), "#contacto");
             const history = page.locator("#historia");
             assert.equal(await history.locator(".history-line > li").count(), 3);
             for (const detail of await history.locator("details").all()) {
@@ -423,4 +455,58 @@ test("El plan SEO rechaza rutas ambiguas y destinos incompletos", () => {
                    astrapulse: "https://ejemplo.invalid/s/" };
   assert.throws(() => productionPlan(config));
   assert.throws(() => productionPlan({ ...config, imagenConjunta: config.entrada }));
+});
+
+test("El catálogo estático coincide con los datos y los gráficos locales son pasivos", () => {
+  const { execFileSync } = require("node:child_process");
+  execFileSync(process.execPath, [path.join(__dirname, "../tools/tecnologias.cjs"), "--check"]);
+  const catalog = require("../tools/tecnologias.json");
+  const entries = catalog.categories.flatMap(category => category.technologies);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 65);
+  for (const entry of entries) {
+    if (entry.state) assert(catalog.states.includes(entry.state));
+    if (!entry.logo) continue;
+    const bytes = fs.readFileSync(path.join(root, "kolossus/tecnologias", entry.logo));
+    if (entry.logo.endsWith(".webp")) {
+      assert.equal(bytes.toString("ascii", 0, 4), "RIFF");
+      assert.equal(bytes.toString("ascii", 8, 12), "WEBP");
+      continue;
+    }
+    const svg = bytes.toString("utf8");
+    assert.match(svg, /<svg [^>]*viewBox=/);
+    assert.match(svg, /<path /);
+    assert.doesNotMatch(svg, /<!DOCTYPE|<script|<foreignObject|<image|<style|\son\w+=|href=|url\((?!#[\w.-]+\))/i);
+  }
+});
+
+test("Las fichas distinguen procedencia, representación visible y clasificación institucional", () => {
+  const catalog = require("../tools/tecnologias.json");
+  const allowed = new Set(["Logotipo oficial incorporado", "Logotipo pendiente de verificación", "Icono conceptual", "Identificación mediante texto"]);
+  for (const category of catalog.categories) {
+    const names = category.technologies.map(t => t.name);
+    assert.equal(new Set(category.featured).size, category.featured.length);
+    assert(category.featured.every(name => names.includes(name)));
+    for (const tech of category.technologies) {
+      assert(allowed.has(tech.visual));
+      assert.equal(Boolean(tech.logo), tech.visual === "Logotipo oficial incorporado");
+      assert.equal(Boolean(catalog.conceptIcons[tech.concept]), tech.visual === "Icono conceptual");
+      assert(tech.brandGuide.startsWith("https://") && tech.visualNote);
+      if (tech.logo) assert(tech.assetSource.startsWith("https://") && tech.brandLink.startsWith("https://"));
+    }
+  }
+});
+
+test("Las 65 tecnologías tienen una representación y los pictogramas se resuelven localmente", () => {
+  const catalog = require("../tools/tecnologias.json");
+  const entries = catalog.categories.flatMap(category => category.technologies);
+  const sprite = fs.readFileSync(path.join(root, "kolossus/tecnologias/conceptos.svg"), "utf8");
+  const ids = Array.from(sprite.matchAll(/<symbol id="([^"]+)"/g), match => match[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  assert.equal(entries.filter(item => item.logo).length, 14);
+  assert.equal(entries.filter(item => item.concept).length, 51);
+  for (const item of entries) {
+    assert.notEqual(Boolean(item.logo), Boolean(item.concept));
+    if (item.concept) assert(ids.includes(item.concept));
+  }
+  assert.doesNotMatch(sprite, /<!DOCTYPE|<script|<foreignObject|<image|href=|\son\w+=/i);
 });

@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 30 de noviembre de 2026
+## Estado del proyecto · 3 de diciembre de 2026
 
-**Último hito aprobado · Etapa 21C.8.** Se renovaron las escenas de los perfiles y actividades, la portada de infraestructura y el isotipo del inicio. Darío es el contacto empresarial inicial de KOLOSSUS y Martín es el contacto comercial de Astra Pulse.
+**Último hito aprobado · 21C.9.** La [sección de tecnologías y plataformas de KOLOSSUS](https://starpulseok.github.io/starpulse-web/kolossus/#tecnologias) presenta 65 tecnologías en ocho categorías. La matriz de clasificación queda pendiente de validación institucional.
+
+**Respaldo anterior · [21C.8](https://github.com/starpulseok/starpulse-web/commit/464af6f18e3c54149f9b2858234e2852425212ed).** Se renovaron las escenas de los perfiles y actividades, la portada de infraestructura y el isotipo del inicio. Darío es el contacto empresarial inicial de KOLOSSUS y Martín es el contacto comercial de Astra Pulse.
 
 **Respaldo anterior · [21C.7](https://github.com/starpulseok/starpulse-web/commit/19b4eb7bd32bfd34d8ef571e78baf81d9b2e66dc).** El encabezado presenta Inicio a la izquierda, el logo de la empresa activa en el centro y un único acceso a la otra empresa a la derecha.
 
@@ -119,7 +121,7 @@ En `#equipo`, las dos tarjetas presentan función y responsabilidades; los despl
 
 En `kolossus/index.html`, `#experiencia` reúne los sectores confirmados por KOLOSSUS. Las tarjetas describen necesidades de cada actividad. En `#soluciones-practicas`, cada elemento `details` contiene el nombre de la solución en `summary` y un párrafo con su alcance. Esta estructura admite proyectos reales cuando exista autorización sobre el contenido público. Mantener las propuestas de trabajo diferenciadas de los proyectos realizados.
 
-La sección `#tecnologias` organiza por categoría las herramientas y capacidades confirmadas. Identifica el alcance piloto cuando corresponde. Para ampliarla, verificar el uso efectivo antes de agregar una denominación. Mantener las evidencias privadas fuera del repositorio.
+La sección `#tecnologias` organiza alternativas por proyecto. El catálogo separa la representación visual y su procedencia de la experiencia institucional. Los logos con enlace abren la página oficial indicada por el titular. Las imágenes se sirven localmente.
 
 ## Consultas y reuniones
 
@@ -154,3 +156,5 @@ Las ilustraciones de `kolossus/ilustraciones/` se generaron con ImageGen para el
 La marca transparente deriva de `assets/2024_LOGO_v1.01.png`: se extrajo el fondo blanco y se conservó la silueta azul. El crédito de desarrollo se mantiene como texto hasta que haya una URL de portafolio aprobada.
 
 Las doce escenas ilustrativas de 21C.8 se recortaron de una composición original generada con ImageGen para representar actividades en el centro de Argentina. La portada de infraestructura híbrida se generó por separado con ImageGen y se exportó en WebP a 384 y 620 px. El monograma transparente del inicio se recortó de la marca oficial para conservar detalle a mayor densidad de pantalla.
+
+En la revisión definitiva de 21C.9, 14 tecnologías conservan sus logos oficiales y las otras 51 usan pictogramas conceptuales propios acompañados por sus nombres. El recurso local compartido agrupa los pictogramas por función.

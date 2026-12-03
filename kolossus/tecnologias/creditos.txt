@@ -1,0 +1,73 @@
+Debian Open Use Logo (sin denominación) · © 1999 Software in the Public Interest, Inc.
+Autor del diseño: Raúl Silva. Fuente: https://www.debian.org/logos/openlogo-nd.svg
+Condiciones: https://www.debian.org/logos/ · CC BY-SA 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+Esta copia conserva la geometría y los colores. Se eliminaron metadatos y declaraciones editoriales. Se distribuye bajo la misma licencia.
+
+Node-RED · Marca del OpenJS Foundation. Identificación del proyecto.
+Fuente: https://nodered.org/about/resources/media/node-red-hexagon.svg
+Recursos: https://nodered.org/about/resources/
+Uso descriptivo sin sugerir aval ni titularidad: https://discourse.nodered.org/t/can-i-use-the-node-red-logo-in-commercial-projects/74266
+Se conservaron la geometría y los colores y se eliminaron metadatos y estilos editoriales.
+
+Recursos adicionales para identificación y enlace a los titulares
+
+Proxmox · proxmox.svg
+Original: https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip
+Guía: https://www.proxmox.com/en/about/company-details/media-kit
+Marca del fabricante, con enlace al titular y presencia secundaria.
+
+Apache · apache.webp
+Original: https://httpd.apache.org/images/httpd_logo_400.png
+Guía: https://www.apache.org/foundation/marks/
+Logo del proyecto utilizado como enlace a Apache HTTP Server.
+
+MikroTik · mikrotik.svg
+Original: https://mikrotik.com/logo/library/logo/SVG/MT_Black.svg
+Guía: https://mikrotik.com/logo
+Variante primaria negra con espacio libre alrededor.
+
+ZeroTier · zerotier.svg
+Original: https://www.zerotier.com/wp-content/uploads/2026/05/ZeroTier-Gold-and-Black-Logo-Filled.svg
+Guía: https://www.zerotier.com/media-kit/
+Logo primario dorado y negro para fondo claro del kit de comunicación.
+
+ESP32 / Espressif · espressif.svg
+Original: https://www.espressif.com/sites/all/themes/espressif/images/logo-guidelines/Espressif-PressKit.zip
+Guía: https://www.espressif.com/en/about-espressif/logo-guidelines
+Identidad de Espressif, variante horizontal estándar en inglés; aviso de titularidad en créditos.
+
+Dropbox · dropbox.svg
+Original: https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e
+Guía: https://www.dropbox.com/branding
+Uso documentado de Dropbox y enlace al sitio del titular.
+
+LM Studio · lm-studio.webp
+Original: https://lmstudio.ai/assets/marketing/brand/download/logos/lm-studio-icon-color.png
+Guía: https://lmstudio.ai/brand
+Icono en color para referencia al producto.
+
+Python · python.webp
+Original: https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png
+Guía: https://www.python.org/psf/trademarks/
+Identificación nominativa del lenguaje con el símbolo suministrado por la PSF.
+
+GitHub · github.svg
+Original: https://brand.github.com/GitHub_Logos.zip
+Guía: https://github.com/logos
+Invertocat negro con margen oficial como enlace a GitHub.
+
+n8n · n8n.svg
+Original: https://guidelines.n8n.design/downloads/logo/lockup/n8n-logo-black-accent.svg
+Guía: https://guidelines.n8n.design/logo
+Lockup oficial negro y coral sobre fondo claro. Recurso para publicaciones del kit de prensa.
+
+Node.js · nodejs.svg
+Original: https://nodejs.org/static/logos/nodejsHex.svg
+Guía: https://trademark-policy.openjsf.org/
+Hexágono oficial como enlace al proyecto.
+
+Proxmox® is a registered trademark of Proxmox Server Solutions GmbH.
+All Espressif's logos are trademarks of Espressif Systems (Shanghai) Co., Ltd.
+Python y el símbolo de Python son marcas de la Python Software Foundation. Node.js y Node-RED son marcas de la OpenJS Foundation. Apache HTTP Server pertenece al proyecto de la Apache Software Foundation.
+Los pictogramas de categorías y tecnologías son dibujos conceptuales propios. El catálogo identifica cada tecnología por nombre. Los gráficos de marca proceden de sus titulares.
