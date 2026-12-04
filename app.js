@@ -33,6 +33,16 @@ if (menu) {
       toggle.focus();
     }
   });
+  toggle.addEventListener("keydown", event => {
+    if (menu.open && event.key === "Tab" && !event.shiftKey && !event.altKey &&
+        !event.ctrlKey && !event.metaKey) {
+      const firstLink = nav.querySelector("#section-links a[href]");
+      if (firstLink) {
+        event.preventDefault();
+        firstLink.focus();
+      }
+    }
+  });
   nav.addEventListener("focusout", event => {
     if (event.relatedTarget && !nav.contains(event.relatedTarget)) closeMenu();
   });
