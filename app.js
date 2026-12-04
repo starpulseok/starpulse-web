@@ -12,6 +12,9 @@ if (menu) {
   const toggle = menu.querySelector("summary");
   const nav = menu.closest("nav");
   function closeMenu() { menu.open = false; }
+  document.addEventListener("pointerdown", event => {
+    if (menu.open && !nav.contains(event.target)) closeMenu();
+  }, { passive:true });
   document.addEventListener("click", event => {
     if (!menu.open) return;
     const link = event.target.closest("#section-links a");
@@ -33,7 +36,9 @@ if (menu) {
   nav.addEventListener("focusout", event => {
     if (event.relatedTarget && !nav.contains(event.relatedTarget)) closeMenu();
   });
-  matchMedia("(max-width:50rem)").addEventListener("change", closeMenu);
+  matchMedia("(max-width:50rem)").addEventListener("change", event => {
+    if (!event.matches) closeMenu();
+  });
   window.addEventListener("pageshow", closeMenu);
   window.addEventListener("pagehide", closeMenu);
 }
