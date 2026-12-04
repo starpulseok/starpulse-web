@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Etapa 21C.11 · Identidad gráfica de tecnologías y plataformas · 4 de diciembre de 2026
+
+- Identificación gráfica uniforme para las 65 tecnologías. Se incorporaron las variantes oficiales de Arduino, MQTT, OpenVPN y Nextcloud, con su procedencia, condiciones y enlace al titular.
+
 ## Etapa 21C.10 · Navegación móvil y ciclo tecnológico · 3 de diciembre de 2026
 
 - Encabezado móvil con menú de secciones, navegación por teclado y enlaces HTML accesibles sin JavaScript.

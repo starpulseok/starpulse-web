@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 3 de diciembre de 2026
+## Estado del proyecto · 4 de diciembre de 2026
 
-**Último hito aprobado · 21C.10.** Ambas marcas incorporan un menú compacto y KOLOSSUS ajusta la flecha de retorno del ciclo. Base de la etapa: [0281c79](https://github.com/starpulseok/starpulse-web/commit/0281c79616d5a1af27482497c9ea1a0695a0d41b).
+**Último hito aprobado · 21C.11.** Las 65 tecnologías de KOLOSSUS tienen identificación gráfica con el nombre debajo. Hay 18 fichas con logo y 47 con símbolo funcional. La matriz de experiencia conserva su clasificación pendiente. La base de esta etapa es [783e1bc](https://github.com/starpulseok/starpulse-web/commit/783e1bc5f157fb401e4e0b1a2cc09a562af0772c).
+
+**Hito anterior · 21C.10.** Ambas marcas incorporan un menú compacto y KOLOSSUS ajusta la flecha de retorno del ciclo. Base de la etapa: [0281c79](https://github.com/starpulseok/starpulse-web/commit/0281c79616d5a1af27482497c9ea1a0695a0d41b).
 
 **Hito anterior · 21C.9.** La [sección de tecnologías y plataformas de KOLOSSUS](https://starpulseok.github.io/starpulse-web/kolossus/#tecnologias) presenta 65 tecnologías en ocho categorías. La matriz de clasificación queda pendiente de validación institucional.
 

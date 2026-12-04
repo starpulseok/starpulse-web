@@ -62,6 +62,7 @@ kolossus/logo-240.webp
 kolossus/logo.webp
 kolossus/styles.css
 kolossus/tecnologias/apache.webp
+kolossus/tecnologias/arduino.svg
 kolossus/tecnologias/conceptos.svg
 kolossus/tecnologias/creditos.txt
 kolossus/tecnologias/debian.svg
@@ -70,9 +71,12 @@ kolossus/tecnologias/espressif.svg
 kolossus/tecnologias/github.svg
 kolossus/tecnologias/lm-studio.webp
 kolossus/tecnologias/mikrotik.svg
+kolossus/tecnologias/mqtt.svg
 kolossus/tecnologias/n8n.svg
+kolossus/tecnologias/nextcloud.svg
 kolossus/tecnologias/node-red.svg
 kolossus/tecnologias/nodejs.svg
+kolossus/tecnologias/openvpn.webp
 kolossus/tecnologias/proxmox.svg
 kolossus/tecnologias/python.webp
 kolossus/tecnologias/zerotier.svg

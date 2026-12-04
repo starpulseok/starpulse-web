@@ -97,3 +97,7 @@ Los enlaces del encabezado se definen una sola vez por marca. Hasta 50 rem, el c
 Como referencia del cierre de 21C.10, la altura del encabezado cerrado es de 103,4 px a 320, 390 y 430 px y de 55,4 px a 768 px, con el tamaño de texto predeterminado. Comprobá las 26 pruebas y los 86 archivos de publicación.
 
 En el SVG del ciclo, la flecha de retorno se construye con la punta en el origen local y el eje horizontal como tangente. La traslación la lleva al punto superior del círculo y la rotación de −30° alrededor del centro la ubica entre las etapas 06 y 01. Si cambia el radio, revisá el punto superior y ejecutá la prueba geométrica en las seis etapas.
+
+## Identidades de las tecnologías
+
+La referencia aprobada de 21C.11 comprende 27 pruebas y 90 archivos de publicación. Se usan 18 fichas con logotipo y 47 con símbolo conceptual. Dos fichas de Proxmox comparten el logo corporativo del kit oficial. El catálogo registra el criterio individual en `visualNote` y la guía del titular en `brandGuide`. Para validar una sustitución, verificá la identidad exacta del producto, las condiciones para el uso previsto y el enlace de destino. Guardá el original de referencia en `assetSource`, registrá la procedencia en créditos y agregá el archivo local al inventario. Regenerá el HTML y verificá la alineación con los desplegables abiertos y cerrados. La aprobación de una imagen y la validación de experiencia por Darío se registran por separado.

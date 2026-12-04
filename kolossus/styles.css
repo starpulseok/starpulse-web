@@ -115,11 +115,15 @@ blockquote { font-size:clamp(1.45rem,2.55vw,2.65rem); line-height:1.32; letter-s
 .tech-card p { margin:.6rem 0 .85rem; line-height:1.45; }
 .tech-card small { display:inline-block; margin-top:.45rem; color:#184782; font-weight:650; }
 .tech-evolution { border-color:#7fb1ff; box-shadow:inset 0 4px #0866ff; background:#edf5ff; }
-.tech-names { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; gap:.4rem .5rem; margin:0; padding:0; list-style:none; }
-.tech-names li { display:flex; align-items:center; gap:.4rem; min-width:0; min-height:2rem; font-size:.9375rem; line-height:1.35; color:#233a53; overflow-wrap:anywhere; }
-.tech-names a { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:.35rem; padding:.4rem .2rem; min-height:48px; min-width:48px; max-width:100%; color:#154e94; text-decoration-thickness:1px; text-underline-offset:.15em; }
-.tech-names img { width:5rem; max-width:100%; height:2.25rem; object-fit:contain; object-position:left center; }
-.tech-names svg { flex:0 0 1.15rem; width:1.15rem; height:1.15rem; color:#315b85; }
+.tech-names { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.45rem; margin:0; padding:0; list-style:none; }
+.tech-names li { min-width:0; border-radius:.5rem; background:#f5f8fc; color:#233a53; }
+.tech-names li,.tech-names a { display:grid; grid-template-rows:3rem auto; align-content:start; justify-items:center; gap:.35rem; text-align:center; font-size:.9375rem; line-height:1.35; }
+.tech-names li { padding:.6rem .25rem; }
+.tech-names li:has(a) { padding:0; }
+.tech-names a { width:100%; height:100%; min-height:48px; grid-row:1 / span 2; padding:.6rem .25rem; color:#154e94; text-underline-offset:.15em; border-radius:inherit; }
+.tech-names img { width:6rem; height:3rem; max-width:100%; object-fit:contain; }
+.tech-names svg { width:2rem; height:2rem; align-self:center; color:#315b85; }
+.tech-names span { max-width:100%; overflow-wrap:anywhere; }
 .tech-names a:focus-visible { outline:3px solid #175abb; outline-offset:2px; }
 .tech-card details { margin-top:.65rem; border-top:1px solid #cfdae8; }
 .tech-card summary { cursor:pointer; padding:.75rem 0; min-height:48px; font-weight:650; color:#154e94; }

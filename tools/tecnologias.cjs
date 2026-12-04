@@ -13,10 +13,10 @@ function list(items) {
     const label = escape(item.name);
     let content = label;
     if (item.logo) {
-      const image = `<img src="tecnologias/${escape(item.logo)}" alt="" width="80" height="36" loading="lazy">`;
+      const image = `<img src="tecnologias/${escape(item.logo)}" alt="" width="96" height="48" loading="lazy">`;
       content = `<a href="${escape(item.brandLink)}">${image}<span>${label}</span></a>`;
     } else if (item.concept) {
-      content = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="tecnologias/conceptos.svg#${escape(item.concept)}"/></svg>${label}`;
+      content = `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="tecnologias/conceptos.svg#${escape(item.concept)}"/></svg><span>${label}</span>`;
     }
     return `<li title="${label}">${content}</li>`;
   }).join("") + "</ul>";

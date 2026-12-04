@@ -71,3 +71,27 @@ Proxmox® is a registered trademark of Proxmox Server Solutions GmbH.
 All Espressif's logos are trademarks of Espressif Systems (Shanghai) Co., Ltd.
 Python y el símbolo de Python son marcas de la Python Software Foundation. Node.js y Node-RED son marcas de la OpenJS Foundation. Apache HTTP Server pertenece al proyecto de la Apache Software Foundation.
 Los pictogramas de categorías y tecnologías son dibujos conceptuales propios. El catálogo identifica cada tecnología por nombre. Los gráficos de marca proceden de sus titulares.
+
+Arduino · arduino.svg
+Original: https://content.arduino.cc/brand/arduino-color.svg
+Guía: https://www.arduino.cc/en/trademark/
+Destino: https://www.arduino.cc/
+Identificación descriptiva de la plataforma Arduino con la variante oficial en color. Arduino es una marca registrada de Arduino SA.
+
+MQTT · mqtt.svg
+Original: https://raw.githubusercontent.com/mqtt/mqttorg-graphics/master/svg/mqtt-icon-solid.svg
+Guía: https://github.com/mqtt/mqttorg-graphics
+Destino: https://mqtt.org/
+El proyecto admite el logo vigente en sitios que describen el protocolo. Enlace a mqtt.org y uso sin atribuir aval de la comunidad u organismo de normalización.
+
+Nextcloud · nextcloud.svg
+Original: https://nextcloud.com/c/uploads/2025/10/Nextcloud_02-blue-logo.svg
+Guía: https://nextcloud.com/trademarks/
+Destino: https://nextcloud.com/
+Variante azul del kit oficial usada exclusivamente como enlace a nextcloud.com. Permiso revocable; retirar en 24 horas si se revoca. Revisar por separado cualquier anuncio de servicios Nextcloud.
+
+OpenVPN · openvpn.webp
+Original: https://community.openvpn.net/Pages/OpenvpnLogosAndIcons/openvpn_logo1.png
+Guía: https://community.openvpn.net/Pages/OpenvpnLogosAndIcons
+Destino: https://openvpn.net/
+Recurso que la comunidad oficial identifica para páginas y documentos. Se conserva la marca reconocible y se enlaza al titular. La autorización corresponde a esta variante gráfica.

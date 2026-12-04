@@ -264,6 +264,17 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
                 const pictogram = card.locator("li").filter({ has: page.locator('use[href="tecnologias/conceptos.svg#' + item.concept + '"]') });
                 assert((await pictogram.allTextContents()).includes(item.name));
               }
+              async function checkLabels(items) {
+                assert(await items.evaluateAll(nodes => nodes.every(node => {
+                  const graphic = node.querySelector("img, svg").getBoundingClientRect();
+                  const label = node.querySelector("span").getBoundingClientRect();
+                  return graphic.width > 0 && graphic.height > 0 && label.height > 0 &&
+                    label.top >= graphic.bottom - 1 &&
+                    Math.abs((label.left + label.right) - (graphic.left + graphic.right)) <= 2 &&
+                    node.scrollWidth <= node.clientWidth + 1;
+                })));
+              }
+              await checkLabels(card.locator(":scope > ul li"));
               const extra = card.locator("details");
               if (await extra.count()) {
                 const first = extra.locator("li").first();
@@ -271,6 +282,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
                 await extra.locator("summary").focus();
                 await page.keyboard.press("Enter");
                 assert(await first.isVisible());
+                await checkLabels(extra.locator("li"));
                 for (const image of await extra.locator("img").all()) {
                   await image.scrollIntoViewIfNeeded();
                   const handle = await image.elementHandle();
@@ -583,11 +595,21 @@ test("Las 65 tecnologías tienen una representación y los pictogramas se resuel
   const sprite = fs.readFileSync(path.join(root, "kolossus/tecnologias/conceptos.svg"), "utf8");
   const ids = Array.from(sprite.matchAll(/<symbol id="([^"]+)"/g), match => match[1]);
   assert.equal(ids.length, new Set(ids).size);
-  assert.equal(entries.filter(item => item.logo).length, 14);
-  assert.equal(entries.filter(item => item.concept).length, 51);
+  assert.equal(entries.filter(item => item.logo).length, 18);
+  assert.equal(entries.filter(item => item.concept).length, 47);
   for (const item of entries) {
     assert.notEqual(Boolean(item.logo), Boolean(item.concept));
     if (item.concept) assert(ids.includes(item.concept));
   }
   assert.doesNotMatch(sprite, /<!DOCTYPE|<script|<foreignObject|<image|href=|\son\w+=/i);
+});
+
+test("El inventario incluye cada identidad local y los créditos remiten a su original", () => {
+  const catalog = require("../tools/tecnologias.json");
+  const inventory = new Set(fs.readFileSync(path.join(__dirname, "../tools/publicacion.txt"), "utf8").trim().split(/\r?\n/));
+  const credits = fs.readFileSync(path.join(root, "kolossus/tecnologias/creditos.txt"), "utf8");
+  for (const item of catalog.categories.flatMap(category => category.technologies)) {
+    assert(inventory.has("kolossus/tecnologias/" + (item.logo || "conceptos.svg")), item.name);
+    if (item.logo) assert(credits.includes(item.assetSource), item.name);
+  }
 });
