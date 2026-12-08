@@ -78,6 +78,47 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
       }
     } finally { await audit.close(); }
   }
+  await t.test("Apertura exclusiva, borradores y canales de los cinco servicios", async () => {
+    for (const [width, touch, scripts] of [[390,true,true],[768,true,false],[1440,false,true],[390,false,false]]) {
+      const page = await browser.newPage({ viewport:{width,height:850}, hasTouch:touch,
+        javaScriptEnabled:scripts, reducedMotion:"reduce" });
+      try {
+        await page.goto(base + "kolossus/");
+        const cards = page.locator("#servicios details.service");
+        const open = cards.locator("xpath=self::*[@open]");
+        assert.equal(await cards.count(),5);
+        assert.equal(await open.count(),0);
+        async function activate(index) {
+          const summary = cards.nth(index).locator("summary");
+          if (touch) await summary.tap();
+          else await summary.press("Enter");
+        }
+        for (let from=0; from<5; from++) {
+          const source = cards.nth(from);
+          await activate(from);
+          const note = "Consulta personalizada " + from + " & renovación";
+          if (scripts) await source.locator("textarea").fill(note);
+          for (let to=0; to<5; to++) {
+            await activate(to);
+            assert.equal(await open.count(),from === to ? 0 : 1);
+            if (from !== to) assert(await cards.nth(to).locator(".answer").isVisible());
+            await activate(from);
+            assert.equal(await open.count(),1);
+            assert(await source.locator(".answer").isVisible());
+            if (scripts) {
+              assert.equal(await source.locator("textarea").inputValue(),note);
+              for (const [selector,param] of [[".chat","text"],[".mail","body"],[".meet-link","body"]]) {
+                const url = new URL(await source.locator(selector).getAttribute("href"));
+                assert(url.searchParams.get(param).includes(note));
+              }
+            }
+          }
+          await activate(from);
+          assert.equal(await open.count(),0);
+        }
+      } finally { await page.close(); }
+    }
+  });
   await t.test("Menú compacto, foco, historial y orientación horizontal", async () => {
     const page = await browser.newPage({ viewport:{width:768,height:360}, hasTouch:true, reducedMotion:"reduce" });
     try {
@@ -255,11 +296,13 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             const categories = require("../tools/tecnologias.json").categories;
             const cards = tech.locator(".tech-card");
             assert.equal(await cards.count(), 8);
+            assert.equal(await cards.locator("li").count(), 65);
+            assert.equal(await cards.locator("li a, li [role=link], li [onclick], li [tabindex]").count(), 0);
             assert.deepEqual(await cards.locator("h3").allTextContents(), categories.map(c => c.title));
             for (const [index, card] of (await cards.all()).entries()) {
               const { technologies, featured } = categories[index];
-              assert.deepEqual(await card.locator(":scope > ul li").allTextContents(), featured);
-              assert.deepEqual(await card.locator("details li").allTextContents(), technologies.filter(t => !featured.includes(t.name)).map(t => t.name));
+              assert.deepEqual(await card.locator(":scope > ul li > span").allTextContents(), featured);
+              assert.deepEqual(await card.locator("details li > span").allTextContents(), technologies.filter(t => !featured.includes(t.name)).map(t => t.name));
               for (const item of technologies.filter(t => t.concept)) {
                 const pictogram = card.locator("li").filter({ has: page.locator('use[href="tecnologias/conceptos.svg#' + item.concept + '"]') });
                 assert((await pictogram.allTextContents()).includes(item.name));
@@ -268,7 +311,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
                 assert(await items.evaluateAll(nodes => nodes.every(node => {
                   const graphic = node.querySelector("img, svg").getBoundingClientRect();
                   const label = node.querySelector("span").getBoundingClientRect();
-                  return graphic.width > 0 && graphic.height > 0 && label.height > 0 &&
+                  return getComputedStyle(node.querySelector("span")).textDecorationLine === "none" && graphic.width > 0 && graphic.height > 0 && label.height > 0 &&
                     label.top >= graphic.bottom - 1 &&
                     Math.abs((label.left + label.right) - (graphic.left + graphic.right)) <= 2 &&
                     node.scrollWidth <= node.clientWidth + 1;
@@ -299,9 +342,10 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               for (const logo of await card.locator("img").all()) {
                 assert.equal(await logo.getAttribute("alt"), "");
                 const owner = logo.locator("..");
-                const name = await owner.textContent();
+                const name = await owner.locator(":scope > span").textContent();
                 const item = technologies.find(t => t.name === name);
-                assert.equal(await owner.getAttribute("href"), item.brandLink);
+                assert.equal(await logo.getAttribute("src"), "tecnologias/" + item.logo);
+                if (item.caption) assert.equal(await owner.locator("small").textContent(), item.caption);
                 assert((await page.request.get(new URL(await logo.getAttribute("src"), page.url()).href)).ok());
               }
             }
@@ -504,7 +548,7 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           assert(await companyLink.isHidden());
           await page.locator('.profile-card[href="#perfil-empresa"]').click();
         }
-        assert(await companyLink.isVisible());
+        await companyLink.waitFor({ state: "visible", timeout: 5000 });
         await companyLink.focus();
         await page.keyboard.press("Enter");
         await page.waitForURL(base + "kolossus/index.html#servicios");
@@ -595,8 +639,8 @@ test("Las 65 tecnologías tienen una representación y los pictogramas se resuel
   const sprite = fs.readFileSync(path.join(root, "kolossus/tecnologias/conceptos.svg"), "utf8");
   const ids = Array.from(sprite.matchAll(/<symbol id="([^"]+)"/g), match => match[1]);
   assert.equal(ids.length, new Set(ids).size);
-  assert.equal(entries.filter(item => item.logo).length, 18);
-  assert.equal(entries.filter(item => item.concept).length, 47);
+  assert.equal(entries.filter(item => item.logo).length, 13);
+  assert.equal(entries.filter(item => item.concept).length, 52);
   for (const item of entries) {
     assert.notEqual(Boolean(item.logo), Boolean(item.concept));
     if (item.concept) assert(ids.includes(item.concept));

@@ -205,12 +205,14 @@
           "name": "Proxmox",
           "source": "https://www.proxmox.com",
           "type": "Producto, proyecto o plataforma",
-          "logo": "proxmox.svg",
           "assetSource": "https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip",
           "brandGuide": "https://www.proxmox.com/en/about/company-details/media-kit",
           "brandLink": "https://www.proxmox.com",
-          "visualNote": "Marca del fabricante, con enlace al titular y presencia secundaria.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "El kit exige enlazar siempre la marca corporativa. Sus variantes de color conservan esa condición.",
+          "visual": "Icono conceptual",
+          "concept": "virtual",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         },
         {
           "name": "Docker",
@@ -226,12 +228,14 @@
           "name": "Apache",
           "source": "https://httpd.apache.org",
           "type": "Producto, proyecto o plataforma",
-          "logo": "apache.webp",
           "assetSource": "https://httpd.apache.org/images/httpd_logo_400.png",
           "brandGuide": "https://www.apache.org/foundation/marks/",
           "brandLink": "https://httpd.apache.org/",
-          "visualNote": "Logo del proyecto utilizado como enlace a Apache HTTP Server.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "Para el logo de Apache HTTP Server en sitios web, la ASF permite el hipervínculo al proyecto. Los demás usos del gráfico requieren aprobación escrita; el emblema de la Fundación es una identidad diferente.",
+          "visual": "Icono conceptual",
+          "concept": "servidor",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         },
         {
           "name": "NGINX",
@@ -334,7 +338,7 @@
           "source": "https://openvpn.net",
           "type": "Producto, proyecto o plataforma",
           "brandGuide": "https://community.openvpn.net/Pages/OpenvpnLogosAndIcons",
-          "visualNote": "Recurso que la comunidad oficial identifica para páginas y documentos. Se conserva la marca reconocible y se enlaza al titular. La autorización corresponde a esta variante gráfica.",
+          "visualNote": "La página oficial permite utilizar esta variante en documentos y sitios web. El enlace al titular es opcional.",
           "visual": "Logotipo oficial incorporado",
           "logo": "openvpn.webp",
           "assetSource": "https://community.openvpn.net/Pages/OpenvpnLogosAndIcons/openvpn_logo1.png",
@@ -431,7 +435,7 @@
           "source": "https://mqtt.org",
           "type": "Protocolo",
           "brandGuide": "https://github.com/mqtt/mqttorg-graphics",
-          "visualNote": "El proyecto admite el logo vigente en sitios que describen el protocolo. Enlace a mqtt.org y uso sin atribuir aval de la comunidad u organismo de normalización.",
+          "visualNote": "El proyecto permite mostrar estos gráficos en sitios web y solicita enlazar cuando sea posible. La dirección de la comunidad figura en créditos.",
           "visual": "Logotipo oficial incorporado",
           "logo": "mqtt.svg",
           "assetSource": "https://raw.githubusercontent.com/mqtt/mqttorg-graphics/master/svg/mqtt-icon-solid.svg",
@@ -463,7 +467,7 @@
           "assetSource": "https://nodered.org/about/resources/media/node-red-hexagon.svg",
           "brandGuide": "https://nodered.org/about/resources/",
           "brandLink": "https://nodered.org/",
-          "visualNote": "Identificación del proyecto y enlace a su sitio conforme a la política de OpenJS.",
+          "visualNote": "Identificación descriptiva conforme a la aclaración del mantenedor del proyecto, citada en créditos.",
           "visual": "Logotipo oficial incorporado"
         },
         {
@@ -570,12 +574,14 @@
           "name": "Proxmox Backup Server",
           "source": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
           "type": "Producto, proyecto o plataforma",
-          "logo": "proxmox.svg",
           "assetSource": "https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip",
           "brandGuide": "https://www.proxmox.com/en/about/company-details/media-kit",
           "brandLink": "https://www.proxmox.com",
-          "visualNote": "Marca del fabricante, con enlace al titular y presencia secundaria.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "La ficha usaba el mismo logo corporativo que Proxmox. La página del producto no documenta una excepción para una insignia de Backup Server sin enlace.",
+          "visual": "Icono conceptual",
+          "concept": "sincronizar",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         }
       ],
       "methods": [
@@ -621,23 +627,27 @@
           "name": "Dropbox",
           "source": "https://www.dropbox.com",
           "type": "Producto, proyecto o plataforma",
-          "logo": "dropbox.svg",
           "assetSource": "https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e",
           "brandGuide": "https://www.dropbox.com/branding",
           "brandLink": "https://www.dropbox.com/",
-          "visualNote": "Uso documentado de Dropbox y enlace al sitio del titular.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "El titular admite el logo enlazado o con enlace cercano cuando se usa Dropbox, y pide consulta previa para otros usos comerciales en sitios web. El uso del producto está documentado; la autorización para este formato sigue pendiente.",
+          "visual": "Icono conceptual",
+          "concept": "sincronizar",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         },
         {
           "name": "Nextcloud",
           "source": "https://nextcloud.com",
           "type": "Producto, proyecto o plataforma",
           "brandGuide": "https://nextcloud.com/trademarks/",
-          "visualNote": "Variante azul del kit oficial usada exclusivamente como enlace a nextcloud.com. Permiso revocable; retirar en 24 horas si se revoca. Revisar por separado cualquier anuncio de servicios Nextcloud.",
-          "visual": "Logotipo oficial incorporado",
-          "logo": "nextcloud.svg",
+          "visualNote": "Las variantes del kit para sitios web deben enlazar a nextcloud.com. La ficha comercial tampoco constituye una reseña del producto.",
+          "visual": "Icono conceptual",
           "assetSource": "https://nextcloud.com/c/uploads/2025/10/Nextcloud_02-blue-logo.svg",
-          "brandLink": "https://nextcloud.com/"
+          "brandLink": "https://nextcloud.com/",
+          "concept": "nube",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         },
         {
           "name": "Microsoft Azure",
@@ -738,11 +748,12 @@
           "name": "Ollama",
           "source": "https://ollama.com",
           "type": "Producto, proyecto o plataforma",
-          "brandGuide": "https://ollama.com/terms",
-          "visualNote": "La licencia de software y las copias de la llama en Commons no aclaran la autorización del signo gráfico para este uso.",
-          "visual": "Icono conceptual",
-          "concept": "modelo-local",
-          "logoReview": "Logotipo pendiente de verificación"
+          "brandGuide": "https://raw.githubusercontent.com/ollama/ollama/e0e730131950d51c7a75b4381237212d9d1652e1/LICENSE",
+          "visualNote": "Imagen de la documentación oficial distribuida con la licencia MIT de esa revisión. Identificación del proyecto con el dibujo original y aviso de copyright en créditos.",
+          "visual": "Logotipo oficial incorporado",
+          "logo": "ollama.webp",
+          "assetSource": "https://raw.githubusercontent.com/ollama/ollama/e0e730131950d51c7a75b4381237212d9d1652e1/docs/images/logo.png",
+          "brandLink": "https://ollama.com/"
         },
         {
           "name": "Python",
@@ -759,12 +770,13 @@
           "name": "GitHub",
           "source": "https://github.com",
           "type": "Producto, proyecto o plataforma",
-          "logo": "github.svg",
           "assetSource": "https://brand.github.com/GitHub_Logos.zip",
           "brandGuide": "https://github.com/logos",
           "brandLink": "https://github.com/",
-          "visualNote": "Invertocat negro con margen oficial como enlace a GitHub.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "La guía permite mostrar el logo para explicar una integración. La leyenda identifica el workflow de pruebas de este repositorio. Revisar si cambia esa integración.",
+          "visual": "Logotipo oficial incorporado",
+          "logo": "github.svg",
+          "caption": "Pruebas de este sitio en GitHub Actions."
         },
         {
           "name": "n8n",
@@ -781,12 +793,14 @@
           "name": "Node.js",
           "source": "https://nodejs.org",
           "type": "Producto, proyecto o plataforma",
-          "logo": "nodejs.svg",
           "assetSource": "https://nodejs.org/static/logos/nodejsHex.svg",
           "brandGuide": "https://trademark-policy.openjsf.org/",
           "brandLink": "https://nodejs.org/",
-          "visualNote": "Hexágono oficial como enlace al proyecto.",
-          "visual": "Logotipo oficial incorporado"
+          "visualNote": "OpenJS exige permiso escrito para la promoción comercial fuera de las excepciones previstas. El kit ofrece el hexágono y las variantes horizontal y apilada bajo la misma política.",
+          "visual": "Icono conceptual",
+          "concept": "sistema",
+          "logoReview": "Logotipo pendiente de verificación",
+          "emphasizeName": true
         }
       ],
       "featured": [

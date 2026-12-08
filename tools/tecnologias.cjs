@@ -14,11 +14,13 @@ function list(items) {
     let content = label;
     if (item.logo) {
       const image = `<img src="tecnologias/${escape(item.logo)}" alt="" width="96" height="48" loading="lazy">`;
-      content = `<a href="${escape(item.brandLink)}">${image}<span>${label}</span></a>`;
+      content = `${image}<span>${label}</span>`;
     } else if (item.concept) {
       content = `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="tecnologias/conceptos.svg#${escape(item.concept)}"/></svg><span>${label}</span>`;
     }
-    return `<li title="${label}">${content}</li>`;
+    const caption = item.caption ? `<small class="tech-caption">${escape(item.caption)}</small>` : "";
+    const emphasis = item.emphasizeName ? ' class="tech-name-emphasis"' : "";
+    return `<li${emphasis} title="${label}">${content}${caption}</li>`;
   }).join("") + "</ul>";
 }
 

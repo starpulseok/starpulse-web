@@ -10,17 +10,12 @@ Recursos: https://nodered.org/about/resources/
 Uso descriptivo sin sugerir aval ni titularidad: https://discourse.nodered.org/t/can-i-use-the-node-red-logo-in-commercial-projects/74266
 Se conservaron la geometría y los colores y se eliminaron metadatos y estilos editoriales.
 
-Recursos adicionales para identificación y enlace a los titulares
+GitHub · github.svg
+Original: https://brand.github.com/GitHub_Logos.zip
+Guía: https://github.com/logos
+Invertocat identifica la integración de pruebas del sitio con GitHub Actions. GitHub es titular de la marca.
 
-Proxmox · proxmox.svg
-Original: https://www.proxmox.com/images/proxmox/logos/proxmox-logo-pack.zip
-Guía: https://www.proxmox.com/en/about/company-details/media-kit
-Marca del fabricante, con enlace al titular y presencia secundaria.
-
-Apache · apache.webp
-Original: https://httpd.apache.org/images/httpd_logo_400.png
-Guía: https://www.apache.org/foundation/marks/
-Logo del proyecto utilizado como enlace a Apache HTTP Server.
+Recursos de identificación
 
 MikroTik · mikrotik.svg
 Original: https://mikrotik.com/logo/library/logo/SVG/MT_Black.svg
@@ -37,11 +32,6 @@ Original: https://www.espressif.com/sites/all/themes/espressif/images/logo-guide
 Guía: https://www.espressif.com/en/about-espressif/logo-guidelines
 Identidad de Espressif, variante horizontal estándar en inglés; aviso de titularidad en créditos.
 
-Dropbox · dropbox.svg
-Original: https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e
-Guía: https://www.dropbox.com/branding
-Uso documentado de Dropbox y enlace al sitio del titular.
-
 LM Studio · lm-studio.webp
 Original: https://lmstudio.ai/assets/marketing/brand/download/logos/lm-studio-icon-color.png
 Guía: https://lmstudio.ai/brand
@@ -52,46 +42,56 @@ Original: https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media
 Guía: https://www.python.org/psf/trademarks/
 Identificación nominativa del lenguaje con el símbolo suministrado por la PSF.
 
-GitHub · github.svg
-Original: https://brand.github.com/GitHub_Logos.zip
-Guía: https://github.com/logos
-Invertocat negro con margen oficial como enlace a GitHub.
-
 n8n · n8n.svg
 Original: https://guidelines.n8n.design/downloads/logo/lockup/n8n-logo-black-accent.svg
 Guía: https://guidelines.n8n.design/logo
 Lockup oficial negro y coral sobre fondo claro. Recurso para publicaciones del kit de prensa.
 
-Node.js · nodejs.svg
-Original: https://nodejs.org/static/logos/nodejsHex.svg
-Guía: https://trademark-policy.openjsf.org/
-Hexágono oficial como enlace al proyecto.
-
-Proxmox® is a registered trademark of Proxmox Server Solutions GmbH.
 All Espressif's logos are trademarks of Espressif Systems (Shanghai) Co., Ltd.
-Python y el símbolo de Python son marcas de la Python Software Foundation. Node.js y Node-RED son marcas de la OpenJS Foundation. Apache HTTP Server pertenece al proyecto de la Apache Software Foundation.
+Python y el símbolo de Python son marcas de la Python Software Foundation. Node.js y Node-RED son marcas de la OpenJS Foundation.
 Los pictogramas de categorías y tecnologías son dibujos conceptuales propios. El catálogo identifica cada tecnología por nombre. Los gráficos de marca proceden de sus titulares.
 
 Arduino · arduino.svg
 Original: https://content.arduino.cc/brand/arduino-color.svg
 Guía: https://www.arduino.cc/en/trademark/
 Destino: https://www.arduino.cc/
-Identificación descriptiva de la plataforma Arduino con la variante oficial en color. Arduino es una marca registrada de Arduino SA.
+Identificación descriptiva de la plataforma Arduino con la variante oficial en color. Arduino es una marca registrada de Arduino S.r.l.
 
 MQTT · mqtt.svg
 Original: https://raw.githubusercontent.com/mqtt/mqttorg-graphics/master/svg/mqtt-icon-solid.svg
 Guía: https://github.com/mqtt/mqttorg-graphics
 Destino: https://mqtt.org/
-El proyecto admite el logo vigente en sitios que describen el protocolo. Enlace a mqtt.org y uso sin atribuir aval de la comunidad u organismo de normalización.
-
-Nextcloud · nextcloud.svg
-Original: https://nextcloud.com/c/uploads/2025/10/Nextcloud_02-blue-logo.svg
-Guía: https://nextcloud.com/trademarks/
-Destino: https://nextcloud.com/
-Variante azul del kit oficial usada exclusivamente como enlace a nextcloud.com. Permiso revocable; retirar en 24 horas si se revoca. Revisar por separado cualquier anuncio de servicios Nextcloud.
+El proyecto admite el logo vigente en sitios que describen el protocolo. Referencia a mqtt.org sin atribuir aval de la comunidad u organismo de normalización.
 
 OpenVPN · openvpn.webp
 Original: https://community.openvpn.net/Pages/OpenvpnLogosAndIcons/openvpn_logo1.png
 Guía: https://community.openvpn.net/Pages/OpenvpnLogosAndIcons
 Destino: https://openvpn.net/
-Recurso que la comunidad oficial identifica para páginas y documentos. Se conserva la marca reconocible y se enlaza al titular. La autorización corresponde a esta variante gráfica.
+Recurso que la comunidad oficial identifica para páginas y documentos. Se conserva la marca reconocible y el enlace al titular es opcional. La autorización corresponde a esta variante gráfica.
+
+Ollama · ollama.webp
+Original: https://raw.githubusercontent.com/ollama/ollama/e0e730131950d51c7a75b4381237212d9d1652e1/docs/images/logo.png
+Licencia: https://raw.githubusercontent.com/ollama/ollama/e0e730131950d51c7a75b4381237212d9d1652e1/LICENSE
+Conversión sin pérdida a WebP. Identificación de Ollama en el catálogo.
+
+MIT License
+
+Copyright (c) Ollama
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,5 +1,31 @@
 /* Los enlaces base funcionan sin JavaScript. Cada tarjeta edita su propio borrador. */
-for (const card of document.querySelectorAll(".service")) {
+const services = document.querySelectorAll('#servicios details[name="servicios-kolossus"]');
+const nativeGrouping = "name" in HTMLDetailsElement.prototype;
+for (const card of services) {
+  if (!nativeGrouping) {
+    card.addEventListener("toggle", () => {
+      if (card.open) {
+        for (const other of services) {
+          if (other !== card && other.open) other.open = false;
+        }
+      }
+    });
+  }
+  const summary = card.querySelector("summary");
+  summary.addEventListener("click", () => {
+    if (card.open || !Array.from(services).some(other => other.open)) return;
+    const top = summary.getBoundingClientRect().top;
+    // Compensar el espacio liberado arriba antes de pintar la nueva tarjeta.
+    if (!nativeGrouping) {
+      for (const other of services) if (other.open) other.open = false;
+    }
+    requestAnimationFrame(() => {
+      if (!card.open) return;
+      const delta = summary.getBoundingClientRect().top - top;
+      if (Math.abs(delta) > 1) window.scrollBy({ top:delta, behavior:"instant" });
+    });
+  });
+
   const label = card.querySelector(".draft-label");
   const draft = label.querySelector("textarea");
   const chat = card.querySelector(".chat");

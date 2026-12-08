@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## Etapa 21C.12 · Optimización de servicios, catálogo tecnológico y accesibilidad · 7 de diciembre de 2026
+
+- Apertura exclusiva de servicios de KOLOSSUS con consultas editables independientes, navegación por teclado y agrupamiento nativo sin JavaScript.
+- Las 65 fichas de tecnologías muestran el nombre sin enlace ni subrayado. Se incorporó Ollama y se recuperó GitHub para identificar las pruebas en Actions. La grilla reúne 13 fichas con logo y 52 con símbolo funcional. Las seis fichas pendientes destacan el nombre sin reproducir el logotipo.
+- Los enlaces de salto de ambas marcas declaran su posición en el orden natural del teclado mediante `tabindex="0"`.
+
 ## Etapa 21C.11 · Identidad gráfica de tecnologías y plataformas · 4 de diciembre de 2026
 
 - Identificación gráfica uniforme para las 65 tecnologías. Se incorporaron las variantes oficiales de Arduino, MQTT, OpenVPN y Nextcloud, con su procedencia, condiciones y enlace al titular.

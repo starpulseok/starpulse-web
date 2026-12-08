@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 4 de diciembre de 2026
+## Estado del proyecto · 7 de diciembre de 2026
 
-**Último hito aprobado · 21C.11.** Las 65 tecnologías de KOLOSSUS tienen identificación gráfica con el nombre debajo. Hay 18 fichas con logo y 47 con símbolo funcional. La matriz de experiencia conserva su clasificación pendiente. La base de esta etapa es [783e1bc](https://github.com/starpulseok/starpulse-web/commit/783e1bc5f157fb401e4e0b1a2cc09a562af0772c).
+**Último hito aprobado · 21C.12.** Las cinco tarjetas de servicios de KOLOSSUS admiten una sola abierta y conservan cada borrador. Las 65 fichas de tecnologías son informativas, sin enlaces ni subrayados. Se conserva Ollama y se recuperó GitHub para identificar la integración de pruebas del sitio. Hay 13 fichas con logo y 52 con símbolo funcional. Seis de estas últimas destacan el nombre con tipografía institucional mientras se revisan los permisos. El primer Tab alcanza «Saltar al contenido» en ambas marcas. Base del cierre: [3314b41](https://github.com/starpulseok/starpulse-web/commit/3314b41bde67ae9c24f246eddf3f0718c273fd3e).
+
+**Hito anterior · 21C.11.** Las 65 tecnologías de KOLOSSUS tienen identificación gráfica con el nombre debajo. Hay 18 fichas con logo y 47 con símbolo funcional. La matriz de experiencia conserva su clasificación pendiente. La base de esta etapa es [783e1bc](https://github.com/starpulseok/starpulse-web/commit/783e1bc5f157fb401e4e0b1a2cc09a562af0772c).
 
 **Hito anterior · 21C.10.** Ambas marcas incorporan un menú compacto y KOLOSSUS ajusta la flecha de retorno del ciclo. Base de la etapa: [0281c79](https://github.com/starpulseok/starpulse-web/commit/0281c79616d5a1af27482497c9ea1a0695a0d41b).
 
@@ -125,7 +127,7 @@ En `#equipo`, las dos tarjetas presentan función y responsabilidades; los despl
 
 En `kolossus/index.html`, `#experiencia` reúne los sectores confirmados por KOLOSSUS. Las tarjetas describen necesidades de cada actividad. En `#soluciones-practicas`, cada elemento `details` contiene el nombre de la solución en `summary` y un párrafo con su alcance. Esta estructura admite proyectos reales cuando exista autorización sobre el contenido público. Mantener las propuestas de trabajo diferenciadas de los proyectos realizados.
 
-La sección `#tecnologias` organiza alternativas por proyecto. El catálogo separa la representación visual y su procedencia de la experiencia institucional. Los logos con enlace abren la página oficial indicada por el titular. Las imágenes se sirven localmente.
+La sección `#tecnologias` organiza alternativas por proyecto. El catálogo separa la representación visual y su procedencia de la experiencia institucional. Los nombres y gráficos son estáticos. El enlace local a los créditos permite consultar las fuentes. Las imágenes se sirven localmente.
 
 ## Consultas y reuniones
 
