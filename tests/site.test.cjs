@@ -8,6 +8,7 @@ const engines = require("playwright-core");
 const root = path.resolve(process.env.SITE_TEST_ROOT || path.join(__dirname, ".."));
 const prefix = process.env.SITE_TEST_PREFIX || "/starpulse-web/";
 const mime = { html: "text/html; charset=utf-8", css: "text/css", js: "text/javascript", ico: "image/x-icon", svg: "image/svg+xml", txt: "text/plain", png: "image/png", jpg: "image/jpeg", webp: "image/webp" };
+const astraEmail = "astrapulse@kolossus.com.ar";
 const engine = process.env.BROWSER || "chromium";
 
 async function setMenu(page, open) {
@@ -245,6 +246,8 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
           assert(await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')]
             .every(a => document.getElementById(a.hash.slice(1)))), brand + ": destino de anclas");
           if (brand === "Astra Pulse") {
+            const recipients = await page.locator('a[href^="mailto:"]').evaluateAll(links => links.map(link => new URL(link.href).pathname));
+            assert(recipients.length > 0 && recipients.every(address => address === astraEmail));
             assert.equal(await page.locator(".profile-card").count(), 2);
             assert.equal(await page.locator(".activity-card").count(), 10);
             for (const profile of await page.locator(".profile-card").all()) {
@@ -275,7 +278,10 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
               assert.match(await draft.inputValue(), /cotización.*Creación de contenido/);
               await draft.fill("Mi consulta & programas");
               assert.equal(new URL(await page.locator("#explore-wa").getAttribute("href")).searchParams.get("text"),await draft.inputValue());
-              assert.equal(new URL(await page.locator("#explore-email").getAttribute("href")).searchParams.get("body"),await draft.inputValue());
+              const mail = new URL(await page.locator("#explore-email").getAttribute("href"));
+              assert.equal(mail.pathname, astraEmail);
+              assert.equal(mail.searchParams.get("subject"), "Consulta para Astra Pulse");
+              assert.equal(mail.searchParams.get("body"), await draft.inputValue());
             }
             assert(await page.locator("#explore-email").isVisible());
           } else {
@@ -476,7 +482,9 @@ test("Navegación de las dos marcas bajo el prefijo del repositorio", async t =>
             assert(generated.includes("Sol & Río"));
             const custom = generated + "\nPrueba & + # %";
             await draft.fill(custom);
-            assert.equal(new URL(await editor.locator("[data-mail]").getAttribute("href")).searchParams.get("body"),custom);
+            const editedMail = new URL(await editor.locator("[data-mail]").getAttribute("href"));
+            if (brand === "Astra Pulse") assert.equal(editedMail.pathname, astraEmail);
+            assert.equal(editedMail.searchParams.get("body"),custom);
             assert.equal(new URL(await editor.locator("[data-chat]").getAttribute("href")).searchParams.get("text"),custom);
             await page.evaluate(() => Object.defineProperty(navigator,"clipboard",{configurable:true,value:{writeText:async s => {window.copiedDraft=s;}}}));
             await editor.locator("[data-copy]").click();

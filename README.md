@@ -1,8 +1,10 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 7 de diciembre de 2026
+## Estado del proyecto · 9 de diciembre de 2026
 
-**Último hito aprobado · 21C.12.** Las cinco tarjetas de servicios de KOLOSSUS admiten una sola abierta y conservan cada borrador. Las 65 fichas de tecnologías son informativas, sin enlaces ni subrayados. Se conserva Ollama y se recuperó GitHub para identificar la integración de pruebas del sitio. Hay 13 fichas con logo y 52 con símbolo funcional. Seis de estas últimas destacan el nombre con tipografía institucional mientras se revisan los permisos. El primer Tab alcanza «Saltar al contenido» en ambas marcas. Base del cierre: [3314b41](https://github.com/starpulseok/starpulse-web/commit/3314b41bde67ae9c24f246eddf3f0718c273fd3e).
+**Último hito aprobado · 21C.13.** El contacto comercial de Astra Pulse, los perfiles Empresa/Persona y los borradores de consulta usan `astrapulse@kolossus.com.ar`. La base del cierre es [4b0446c](https://github.com/starpulseok/starpulse-web/commit/4b0446c909f2da91d0505347a8476827c243680c).
+
+**Hito anterior · 21C.12.** Las cinco tarjetas de servicios de KOLOSSUS admiten una sola abierta y conservan cada borrador. Las 65 fichas de tecnologías son informativas, sin enlaces ni subrayados. Se conserva Ollama y se recuperó GitHub para identificar la integración de pruebas del sitio. Hay 13 fichas con logo y 52 con símbolo funcional. Seis de estas últimas destacan el nombre con tipografía institucional mientras se revisan los permisos. El primer Tab alcanza «Saltar al contenido» en ambas marcas. Base del cierre: [3314b41](https://github.com/starpulseok/starpulse-web/commit/3314b41bde67ae9c24f246eddf3f0718c273fd3e).
 
 **Hito anterior · 21C.11.** Las 65 tecnologías de KOLOSSUS tienen identificación gráfica con el nombre debajo. Hay 18 fichas con logo y 47 con símbolo funcional. La matriz de experiencia conserva su clasificación pendiente. La base de esta etapa es [783e1bc](https://github.com/starpulseok/starpulse-web/commit/783e1bc5f157fb401e4e0b1a2cc09a562af0772c).
 

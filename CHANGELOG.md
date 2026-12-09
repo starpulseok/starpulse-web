@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Etapa 21C.13 · Correo corporativo de Astra Pulse · 9 de diciembre de 2026
+
+- El destinatario comercial pasó de `starpulse.contacto@gmail.com` a `astrapulse@kolossus.com.ar` en los enlaces HTML, el explorador y las consultas editables. Se conservaron los asuntos y cuerpos de los mensajes.
+
 ## Etapa 21C.12 · Optimización de servicios, catálogo tecnológico y accesibilidad · 7 de diciembre de 2026
 
 - Apertura exclusiva de servicios de KOLOSSUS con consultas editables independientes, navegación por teclado y agrupamiento nativo sin JavaScript.

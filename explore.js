@@ -18,7 +18,7 @@ function updateChannels() {
   }
   const body = encodeURIComponent(text.toWellFormed());
   wa.href = "https://wa.me/5493564661474?text=" + body;
-  mail.href = "mailto:starpulse.contacto@gmail.com?subject=" + encodeURIComponent("Consulta para Astra Pulse") + "&body=" + body;
+  mail.href = "mailto:astrapulse@kolossus.com.ar?subject=" + encodeURIComponent("Consulta para Astra Pulse") + "&body=" + body;
 }
 
 function compose() {
