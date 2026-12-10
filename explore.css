@@ -34,6 +34,9 @@
 .intents button[aria-pressed=true] { background:#16387e; color:white; }
 .explore :focus-visible { outline:3px solid #b55b0c; outline-offset:3px; }
 @media(max-width:45rem) { .activity-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .profile-grid,.alternatives { grid-template-columns:1fr; } .profile-card { min-height:9rem; } }
+@media (max-width:45rem) {
+  .profile-card::before { background:linear-gradient(transparent, #071426b3 40%, #071426eb); }
+}
 @media(prefers-reduced-motion:no-preference) { .profile-card img,.activity-card img { transition:transform .3s ease; } .profile-card:hover img,.activity-card:hover img { transform:scale(1.035); } .solution:not([hidden]) { animation:explore-in .23s ease-out; } @keyframes explore-in { from { opacity:.8; transform:translateY(4px); } } }
 
 .parts-consult { margin-top:1rem; border-top:1px solid #526680; padding-top:.65rem; }

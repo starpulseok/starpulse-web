@@ -1,5 +1,65 @@
 # Mantenimiento del sitio conjunto
 
+## Aprobación definitiva y migración · Etapa 21D
+
+La referencia aprobada funcionalmente el 9 de diciembre de 2026 es `3b5e7665b8b555ad384b256d8f071af11df9f6ee`. Se verificaron 28 pruebas por motor en Chromium, Firefox y WebKit, 178 referencias locales y el ZIP de 86 archivos. El respaldo incluye el manifiesto y SHA256SUMS.txt. El SHA-256 del ZIP auditado es `21d872ef2e876d4443f8b53a5dc98cacd489ed59d484c0ade48efb286b471777`.
+
+### Alcance público y reserva institucional
+
+La revisión contiene 114 archivos versionados. El paquete selecciona 86 mediante `tools/publicacion.txt`. Los 28 restantes incluyen documentación, herramientas, pruebas, originales de imágenes y gráficos retirados. Pages respondió HTTP 200 para `/starpulse-web/tools/tecnologias.json`, que queda fuera del ZIP. El repositorio público también permite leer sus archivos versionados. El inventario delimita la distribución de producción. La directiva `noindex` controla la indexación y cualquier visitante con la URL puede leer el contenido servido.
+
+| Material revisado | Decisión |
+|---|---|
+| 65 fichas, fuentes, titulares, avisos y créditos | Aptos para la presentación identificativa aprobada. El catálogo fuente contiene guías, notas sobre permisos y estados posibles de experiencia. Las fichas del JSON no asignan una clasificación individual de experiencia. |
+| Evaluaciones por cliente, evidencias de proyectos, decisiones internas de clasificación, solicitudes de permiso y sus respuestas | Mantener las futuras evidencias y deliberaciones en documentación privada. Darío valida qué clasificación puede comunicarse y ambos responsables autorizan cualquier publicación identificable. |
+| Originales históricos y gráficos descartados | Conservar la trazabilidad. Su presencia en Git no autoriza su uso en el sitio ni su copia al directorio de producción. |
+| Contactos, recursos y archivos de trabajo | Los datos personales identificados en las páginas corresponden a perfiles y canales profesionales publicados. En el paquete no se detectaron credenciales por los patrones revisados ni coordenadas GPS en las 50 imágenes raster. Mantener respaldos operativos, accesos y datos de terceros fuera del repositorio y del directorio servido. |
+
+### Revisión de contraste y mejoras registradas
+
+Se inspeccionaron capturas a 390 y 1440 px y se comparó el color del texto con el fondo renderizado bajo sus caracteres. El muestreo incluyó las portadas, enlaces en texto, perfiles sobre fotografía y las diez actividades. Para que el antialiasing no distorsionara el cálculo, se midió el fondo con el texto temporalmente transparente en el navegador.
+
+| Elemento | Resultado |
+|---|---|
+| Inicio sobre degradados | La firma azul alcanzó al menos 7,64:1 y la descripción de Astra Pulse, 11,90:1. Las flechas oscuras sobre sus círculos azul y dorado alcanzaron 9,25:1 y 12,28:1. |
+| Portada y enlaces de KOLOSSUS | El título azul sobre blanco alcanzó 4,82:1. Los enlaces ISO/IEC 27001 y 27002, dentro del desplegable abierto, conservaron el subrayado y alcanzaron 9,38:1. El enlace al Cluster alcanzó 7,63:1 y también está subrayado. |
+| Astra Pulse | El texto de las diez actividades alcanzó 13,21:1. En la tarjeta Empresa, la descripción sobre fotografía alcanzó 5,38:1 en celular. En Persona, la descripción de 15,68 px y peso normal alcanzó **4,16:1** en parte de la foto a 390 px y 11,15:1 a 1440 px. Estos valores corresponden a la auditoría anterior al ajuste. El criterio de aceptación para ese texto es al menos 4,5:1. |
+
+#### Corrección verificada y aprobada el 10 de diciembre de 2026
+
+La capa azul oscura de las tarjetas Empresa y Persona se intensifica desde el 40 % de la altura solo en el diseño de una columna (hasta 45 rem). La medición inicial también detectó una caída en la descripción de Empresa a 320 px. Se conservaron la fotografía, el tamaño y la posición del texto de ambas tarjetas.
+
+Contraste mínimo de la **descripción blanca**, expresado como relación respecto del fondo. En Chromium se capturó el fondo conservando la disposición del texto y se buscó el píxel más claro de cada rectángulo de línea completo. Cada cifra es el peor resultado entre reposo, foco de teclado, puntero encima, pulsación y perfil seleccionado. Esta medición abarca también el espacio entre los caracteres y explica la diferencia con el muestreo inicial de 4,16:1 a 390 px.
+
+| Ancho (px) | Persona antes | Persona después | Empresa antes | Empresa después |
+|---:|---:|---:|---:|---:|
+| 320 | 4,55 | 9,95 | 4,38 | 9,53 |
+| 360 | 4,50 | 9,93 | 5,29 | 10,67 |
+| 390 | 3,75 | 8,99 | 5,38 | 10,67 |
+| 430 | 4,01 | 9,25 | 5,54 | 10,86 |
+| 768 | 5,77 | 5,77 | 5,81 | 5,81 |
+| 1024 | 5,22 | 5,22 | 6,47 | 6,47 |
+| 1280 | 8,52 | 8,52 | 10,84 | 10,84 |
+| 1440 | 9,41 | 9,41 | 12,70 | 12,70 |
+| 1920 | 9,13 | 9,13 | 12,53 | 12,53 |
+
+El título grande más exigente alcanzó 3,01:1 (Empresa a 320 px). Las descripciones superaron 5:1 en todos los estados y anchos medidos. De 768 a 1920 px, las cinco capturas comparativas de las tarjetas en reposo fueron idénticas píxel a píxel. La suite posterior al ajuste aprobó 28/28 en Chromium, Firefox y WebKit, sin omisiones. La selección táctil de ambos perfiles se verificó con y sin JavaScript en Chromium y WebKit. El inventario local contiene los 86 archivos previstos y pasó la verificación de enlaces y de `noindex` del generador.
+
+**Mejoras opcionales registradas.** Revisar la semántica del bloque de derivación entre marcas en Astra Pulse. Evaluar el peso inicial de sus imágenes en la red definitiva y el pequeño desplazamiento del Inicio si resulta perceptible en dispositivos reales. En la auditoría local, el CLS del Inicio fue de 0,015 a 0,030. Las páginas internas registraron cero en las muestras. Estas propuestas quedan pendientes de priorización.
+
+### Checklist de aprobación y migración
+
+- [x] Aprobar funcionalmente la revisión, comprobar la navegación con y sin JavaScript, los borradores y los destinatarios de WhatsApp y correo.
+- [x] Verificar inventario, manifiesto, sumas, ruta histórica, 404 y permanencia de `noindex` en la vista preliminar.
+- [x] Revisar el alcance público del catálogo y el contraste visual sobre imágenes, degradados y enlaces.
+- [x] Corregir y medir el contraste de las descripciones de Empresa y Persona en los nueve anchos y cinco estados.
+- [ ] Completar la comprobación con lector de pantalla de los recorridos principales.
+- [ ] Martín y Darío aprueban contenidos, contactos, reservas institucionales, URL y montajes de cada marca, imagen social, convivencia con XOOPS, responsables del corte y criterio de reversión.
+- [ ] Con autorización de infraestructura, respaldar el sitio anterior y los datos necesarios fuera de la raíz web. Ensayar la restauración y verificar que el sitio anterior vuelva a atender sus rutas antes del corte.
+- [ ] Generar el paquete desde la revisión aprobada con destinos reales. Verificar inventario y sumas. Ensayarlo en un montaje aislado y protegido de la indexación. Validar por HTTP los archivos permitidos y la ausencia de herramientas, respaldos y originales excluidos.
+- [ ] Verificar HTTPS, cabeceras, MIME, caché, compresión, 404, redirecciones históricas, enlaces entre marcas, metadatos sociales, canónicas, robots y sitemap en sus URL definitivas.
+- [ ] Registrar autorización del corte y de indexación de producción, con responsables disponibles para revertir. Mantener `noindex` en el preview. Tras el corte, repetir navegación, contactos y controles de indexación. Si falla un recorrido crítico, ejecutar la reversión ensayada y registrar el resultado.
+
 ## Desarrollo desde dos equipos
 
 Usá Git, Node.js 22 y Python 3.9 o posterior. El sitio es estático. Cloná el repositorio en cada equipo y seleccioná `desarrollo`. Antes de editar, ejecutá `git status -sb`, `git fetch origin` y, con el árbol limpio, `git pull --ff-only origin desarrollo`. Revisá diferencias antes de integrar ramas divergentes. Los archivos sin commit solo están disponibles en el equipo donde se editaron. Después de las pruebas y la aprobación, subí el commit a `desarrollo` y sincronizá el segundo equipo. La integración a `main`, el etiquetado y la publicación requieren autorización independiente. Un push a desarrollo puede actualizar el preview de Pages.

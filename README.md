@@ -1,8 +1,12 @@
 # Astra Pulse y KOLOSSUS
 
-## Estado del proyecto · 9 de diciembre de 2026
+## Estado del proyecto · 10 de diciembre de 2026
 
-**Último hito aprobado · 21C.13.** El contacto comercial de Astra Pulse, los perfiles Empresa/Persona y los borradores de consulta usan `astrapulse@kolossus.com.ar`. La base del cierre es [4b0446c](https://github.com/starpulseok/starpulse-web/commit/4b0446c909f2da91d0505347a8476827c243680c).
+**Etapa 21D · Auditoría funcional aprobada.** La base auditada es [3b5e766](https://github.com/starpulseok/starpulse-web/commit/3b5e7665b8b555ad384b256d8f071af11df9f6ee). Tras ajustar el degradado pasaron 28 pruebas por motor en Chromium, Firefox y WebKit. Se verificaron los 86 archivos del paquete. Pages también sirve el catálogo fuente, excluido de esa distribución. El ajuste de contraste recibió aprobación técnica para la vista preliminar. A 390 px, el mínimo de la descripción de Persona pasó de 3,75:1 a 8,99:1 entre los cinco estados medidos.
+
+**Lanzamiento pendiente.** Aprobar los destinos definitivos y ensayar montaje, convivencia con XOOPS y restauración antes de autorizar el corte y la indexación. El preview conserva `noindex`. [Checklist de aprobación y migración](MANTENIMIENTO.md#aprobación-definitiva-y-migración--etapa-21d)
+
+**Último hito de implementación · 21C.13.** El contacto comercial de Astra Pulse, los perfiles Empresa/Persona y los borradores de consulta usan `astrapulse@kolossus.com.ar`. La base del cierre es [4b0446c](https://github.com/starpulseok/starpulse-web/commit/4b0446c909f2da91d0505347a8476827c243680c).
 
 **Hito anterior · 21C.12.** Las cinco tarjetas de servicios de KOLOSSUS admiten una sola abierta y conservan cada borrador. Las 65 fichas de tecnologías son informativas, sin enlaces ni subrayados. Se conserva Ollama y se recuperó GitHub para identificar la integración de pruebas del sitio. Hay 13 fichas con logo y 52 con símbolo funcional. Seis de estas últimas destacan el nombre con tipografía institucional mientras se revisan los permisos. El primer Tab alcanza «Saltar al contenido» en ambas marcas. Base del cierre: [3314b41](https://github.com/starpulseok/starpulse-web/commit/3314b41bde67ae9c24f246eddf3f0718c273fd3e).
 
@@ -44,6 +48,7 @@ Los indicadores muestran ejecuciones remotas. El primero reúne Chromium, Firefo
 
 | Hito | Próximo paso |
 | --- | --- |
+| 21D · Cierre documental | Aprobación técnica completada. Queda pendiente la aprobación institucional y de infraestructura para la migración. |
 | 20D · Infraestructura | Retomar al recibir autorización y las decisiones de alojamiento y dominios. |
 | Lanzamiento v1.0.0 | Validar las URL definitivas, el paquete de producción y la autorización de publicación e indexación. |
 

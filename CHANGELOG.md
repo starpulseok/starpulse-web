@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## Etapa 21D · Auditoría funcional y contraste móvil · 10 de diciembre de 2026
+
+- Candidata aprobada funcionalmente sobre `3b5e766` con 28/28 pruebas en cada uno de los tres motores, 178 referencias locales comprobadas y 86 archivos de distribución verificados.
+- Se documentaron la exposición del catálogo fuente en Pages, los criterios de reserva y la revisión manual de contraste. El muestreo inicial de Persona a 390 px dio 4,16:1. El control de toda la caja de texto detectó también una caída en Empresa a 320 px.
+- Se registraron las mejoras opcionales y el checklist previo al lanzamiento, incluidos destinos, convivencia con XOOPS, restauración y autorización de indexación. El ajuste local de la capa de fondo conserva las fotos y supera 5:1 en las descripciones de ambos perfiles en los nueve anchos y cinco estados. La suite final aprobó 28 pruebas por motor en Chromium, Firefox y WebKit. Cierre técnico aprobado para la publicación preliminar en desarrollo.
+
 ## Etapa 21C.13 · Correo corporativo de Astra Pulse · 9 de diciembre de 2026
 
 - El destinatario comercial pasó de `starpulse.contacto@gmail.com` a `astrapulse@kolossus.com.ar` en los enlaces HTML, el explorador y las consultas editables. Se conservaron los asuntos y cuerpos de los mensajes.
